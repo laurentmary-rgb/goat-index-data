@@ -1,0 +1,19 @@
+{
+  "atp": [
+    { "player": "Novak Djokovic", "level": "GS", "result": "W", "expect": 24 },
+    { "player": "Rafael Nadal", "level": "GS", "result": "W", "expect": 22 },
+    { "player": "Roger Federer", "level": "GS", "result": "W", "expect": 20 },
+    { "player": "Novak Djokovic", "level": "FIN", "result": "W", "expect": 7 },
+    { "player": "Novak Djokovic", "level": "M1000", "result": "W", "expect": 40 },
+    { "player": "Rafael Nadal", "level": "M1000", "result": "W", "expect": 36 },
+    { "player": "Novak Djokovic", "weeksNo1": 428 }
+  ],
+  "wta": [
+    { "player": "Serena Williams", "level": "GS", "result": "W", "expect": 23 },
+    { "player": "Steffi Graf", "level": "GS", "result": "W", "expect": 22 },
+    { "player": "Martina Navratilova", "level": "GS", "result": "W", "expect": 18 },
+    { "player": "Chris Evert", "level": "GS", "result": "W", "expect": 18 },
+    { "player": "Martina Navratilova", "level": "FIN", "result": "W", "expect": 8 },
+    { "player": "Steffi Graf", "weeksNo1": 377 }
+  ]
+}

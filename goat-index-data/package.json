@@ -1,0 +1,9 @@
+{
+  "name": "goat-index-data",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "GOAT Index : collecte Wikipédia, barème et scores des GOAT du sport",
+  "scripts": { "build": "node scripts/build.mjs" },
+  "dependencies": { "linkedom": "^0.18.15" }
+}

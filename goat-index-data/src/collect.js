@@ -105,7 +105,7 @@ export async function collectTour(cfg, log = () => {}) {
     const d = await fetchDoc(cfg.gs);
     const t = tables(d).find(t => /Open Era/i.test(heading(t))) || tables(d).find(t => /Champion/i.test(headerRow(t).join(' ')));
     const h = headerRow(t);
-    const cE = col(h, /Championship|Tournament|Event/i, 1), cW = col(h, /Champion|Winner/i, 2), cF = col(h, /Runner/i, 3);
+    const cE = col(h, /Championship|Tournament|Event/i, 1), cW = col(h, /^(Champions?|Winners?)$/i, 2), cF = col(h, /Runner/i, 3);
     for (const row of grid(t).slice(1)) {
       const y = yearOf(txt(row[0])); if (!y || y < 1968) continue;
       const e = txt(row[cE]);

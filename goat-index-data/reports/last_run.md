@@ -1,6 +1,6 @@
 # Rapport de collecte GOAT Index
 
-Date : 2026-12-09T23:45:42.470Z
+Date : 2026-12-09T23:58:48.655Z
 
 ## ATP
 
@@ -15,9 +15,9 @@ Date : 2026-12-09T23:45:42.470Z
 
 | Contrôle | Attendu | Trouvé | Résultat |
 | --- | --- | --- | --- |
-| Novak Djokovic, GS W | 24 | 0 | ÉCHEC |
-| Rafael Nadal, GS W | 22 | 0 | ÉCHEC |
-| Roger Federer, GS W | 20 | 0 | ÉCHEC |
+| Novak Djokovic, GS W | 24 | 24 | OK |
+| Rafael Nadal, GS W | 22 | 22 | OK |
+| Roger Federer, GS W | 20 | 20 | OK |
 | Novak Djokovic, FIN W | 7 | 7 | OK |
 | Novak Djokovic, M1000 W | 40 | 40 | OK |
 | Rafael Nadal, M1000 W | 36 | 36 | OK |
@@ -31,26 +31,24 @@ Date : 2026-12-09T23:45:42.470Z
 | Rang | Nom | Score | Précédent | Écart |
 | --- | --- | --- | --- | --- |
 | 1 | Novak Djokovic | 100 | 100 | 0 |
-| 2 | Roger Federer | 89 | 90.8 | -1.8 |
-| 3 | Rafael Nadal | 81.3 | 87.3 | -6 (alerte) |
-| 4 | Pete Sampras | 66 | 71.8 | -5.8 (alerte) |
-| 5 | Ivan Lendl | 64.9 | 65.7 | -0.8 |
-| 6 | Andre Agassi | 61.8 | 59.7 | +2.1 |
-| 7 | Jimmy Connors | 58.2 | 64.1 | -5.9 (alerte) |
-| 8 | Andy Murray | 56.4 | 47.2 | +9.2 (alerte) |
-| 9 | John McEnroe | 49.5 | 55.4 | -5.9 (alerte) |
+| 2 | Roger Federer | 90.8 | 90.8 | 0 |
+| 3 | Rafael Nadal | 87.3 | 87.3 | 0 |
+| 4 | Pete Sampras | 71.8 | 71.8 | 0 |
+| 5 | Ivan Lendl | 65.7 | 65.7 | 0 |
+| 6 | Jimmy Connors | 64.1 | 64.1 | 0 |
+| 7 | Andre Agassi | 59.7 | 59.7 | 0 |
+| 8 | Björn Borg | 55.5 | 55.5 | 0 |
+| 9 | John McEnroe | 55.4 | 55.4 | 0 |
 | 10 | Stefan Edberg | 48.9 | 48.9 | 0 |
-| 11 | Boris Becker | 47.5 | 47 | +0.5 |
-| 12 | Jannik Sinner | 46.5 | 46.2 | +0.3 |
-| 13 | Björn Borg | 45 | 55.5 | -10.5 (alerte) |
-| 14 | Alexander Zverev | 44.7 | nouveau | - |
-| 15 | Carlos Alcaraz | 42.3 | 47.6 | -5.3 (alerte) |
+| 11 | Carlos Alcaraz | 47.6 | 47.6 | 0 |
+| 12 | Andy Murray | 47.2 | 47.2 | 0 |
+| 13 | Boris Becker | 47 | 47 | 0 |
+| 14 | Jannik Sinner | 46.2 | 46.2 | 0 |
+| 15 | Mats Wilander | 42.1 | 42.1 | 0 |
 
 Probabilité GOAT (5 000 pondérations tirées au hasard) : Novak Djokovic 100 %
 
-7 joueur(s) ont bougé de plus de 5 points : à vérifier avant publication.
-
-3 contrôle(s) en échec : scores ATP NON publiés, la version précédente reste en ligne.
+Scores ATP publiés dans data/scores/atp.json.
 
 ## WTA
 
@@ -65,10 +63,10 @@ Probabilité GOAT (5 000 pondérations tirées au hasard) : Novak Djokovic 100 %
 
 | Contrôle | Attendu | Trouvé | Résultat |
 | --- | --- | --- | --- |
-| Serena Williams, GS W | 23 | 0 | ÉCHEC |
-| Steffi Graf, GS W | 22 | 0 | ÉCHEC |
-| Martina Navratilova, GS W | 18 | 0 | ÉCHEC |
-| Chris Evert, GS W | 18 | 0 | ÉCHEC |
+| Serena Williams, GS W | 23 | 23 | OK |
+| Steffi Graf, GS W | 22 | 22 | OK |
+| Martina Navratilova, GS W | 18 | 18 | OK |
+| Chris Evert, GS W | 18 | 18 | OK |
 | Martina Navratilova, FIN W | 8 | 8 | OK |
 | Steffi Graf, semaines n°1 | 377 | 377 | OK |
 | Finales de Grand Chelem | au moins 400 | 468 | OK |
@@ -79,27 +77,27 @@ Probabilité GOAT (5 000 pondérations tirées au hasard) : Novak Djokovic 100 %
 
 | Rang | Nom | Score | Précédent | Écart |
 | --- | --- | --- | --- | --- |
-| 1 | Martina Navratilova | 93.5 | 92.8 | +0.7 |
-| 2 | Serena Williams | 93.3 | 93.9 | -0.6 |
-| 3 | Steffi Graf | 88.5 | 95.4 | -6.9 (alerte) |
-| 4 | Martina Hingis | 75.2 | 61.4 | +13.8 (alerte) |
-| 5 | Chris Evert | 72.4 | 83.6 | -11.2 (alerte) |
-| 6 | Lindsay Davenport | 65.4 | 53.5 | +11.9 (alerte) |
-| 7 | Monica Seles | 64.7 | 67.7 | -3 |
-| 8 | Maria Sharapova | 59.5 | 50 | +9.5 (alerte) |
-| 9 | Venus Williams | 58.7 | 53.2 | +5.5 (alerte) |
-| 10 | Aryna Sabalenka | 58.1 | 50.6 | +7.5 (alerte) |
-| 11 | Justine Henin | 57.4 | 56.2 | +1.2 |
-| 12 | Arantxa Sánchez Vicario | 53.4 | 46.1 | +7.3 (alerte) |
-| 13 | Simona Halep | 52.7 | 42.6 | +10.1 (alerte) |
-| 14 | Iga Świątek | 51.4 | 50.3 | +1.1 |
-| 15 | Kim Clijsters | 50 | nouveau | - |
+| 1 | Steffi Graf | 94.2 | 95.4 | -1.2 |
+| 2 | Serena Williams | 93.9 | 93.9 | 0 |
+| 3 | Martina Navratilova | 92.8 | 92.8 | 0 |
+| 4 | Chris Evert | 76 | 83.6 | -7.6 (alerte) |
+| 5 | Monica Seles | 65.3 | 67.7 | -2.4 |
+| 6 | Martina Hingis | 61.4 | 61.4 | 0 |
+| 7 | Lindsay Davenport | 53.6 | 53.5 | +0.1 |
+| 8 | Justine Henin | 53.4 | 56.2 | -2.8 |
+| 9 | Venus Williams | 53.2 | 53.2 | 0 |
+| 10 | Aryna Sabalenka | 50.6 | 50.6 | 0 |
+| 11 | Iga Świątek | 50.3 | 50.3 | 0 |
+| 12 | Maria Sharapova | 50.1 | 50 | +0.1 |
+| 13 | Evonne Goolagong Cawley | 44.7 | 44.6 | +0.1 |
+| 14 | Arantxa Sánchez Vicario | 44.7 | 46.1 | -1.4 |
+| 15 | Simona Halep | 42.6 | 42.6 | 0 |
 
-Probabilité GOAT (5 000 pondérations tirées au hasard) : Martina Navratilova 66.3 %, Serena Williams 28.9 %, Martina Hingis 3.8 %, Steffi Graf 1 %
+Probabilité GOAT (5 000 pondérations tirées au hasard) : Martina Navratilova 47 %, Steffi Graf 37.8 %, Serena Williams 15.2 %
 
-9 joueur(s) ont bougé de plus de 5 points : à vérifier avant publication.
+1 joueur(s) ont bougé de plus de 5 points : à vérifier avant publication.
 
-4 contrôle(s) en échec : scores WTA NON publiés, la version précédente reste en ligne.
+Scores WTA publiés dans data/scores/wta.json.
 
 ---
-Résultat : 7 contrôle(s) bloquant(s) en échec.
+Résultat : tous les contrôles bloquants sont passés.

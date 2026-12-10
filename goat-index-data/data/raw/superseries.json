@@ -1,0 +1,1283 @@
+{
+ "source": "en.wikipedia.org, CC BY-SA 4.0",
+ "finals": [
+  {
+   "year": 1978,
+   "event": "Birmingham WCT",
+   "W": "Björn Borg",
+   "F": "Dick Stockton"
+  },
+  {
+   "year": 1978,
+   "event": "Philadelphia WCT",
+   "W": "Jimmy Connors",
+   "F": "Roscoe Tanner"
+  },
+  {
+   "year": 1978,
+   "event": "Richmond WCT",
+   "W": "Vitas Gerulaitis",
+   "F": "John Newcombe"
+  },
+  {
+   "year": 1978,
+   "event": "St. Louis WCT",
+   "W": "Sandy Mayer",
+   "F": "Eddie Dibbs"
+  },
+  {
+   "year": 1978,
+   "event": "Palm Springs",
+   "W": "Roscoe Tanner",
+   "F": "Raúl Ramírez"
+  },
+  {
+   "year": 1978,
+   "event": "Memphis",
+   "W": "Jimmy Connors",
+   "F": "Tim Gullikson"
+  },
+  {
+   "year": 1978,
+   "event": "Milan WCT",
+   "W": "Björn Borg",
+   "F": "Vitas Gerulaitis"
+  },
+  {
+   "year": 1978,
+   "event": "Rotterdam WCT",
+   "W": "Jimmy Connors",
+   "F": "Raúl Ramírez"
+  },
+  {
+   "year": 1978,
+   "event": "Monte Carlo WCT",
+   "W": "Raúl Ramírez",
+   "F": "Tomáš Šmíd"
+  },
+  {
+   "year": 1978,
+   "event": "Houston WCT<ref>{{Cite web |title=1978 Houston WCT |url=https://www.atptour.com/en/scores/archive/houston/820/2021/draws |access-date=24 March 2022 |website=atptour.com}}</ref>",
+   "W": "Brian Gottfried",
+   "F": "Ilie Năstase"
+  },
+  {
+   "year": 1978,
+   "event": "Las Vegas",
+   "W": "Harold Solomon",
+   "F": "Corrado Barazzutti"
+  },
+  {
+   "year": 1978,
+   "event": "Hamburg",
+   "W": "Guillermo Vilas",
+   "F": "Wojciech Fibak"
+  },
+  {
+   "year": 1978,
+   "event": "Rome",
+   "W": "Björn Borg",
+   "F": "Adriano Panatta"
+  },
+  {
+   "year": 1978,
+   "event": "Washington",
+   "W": "Jimmy Connors",
+   "F": "Eddie Dibbs"
+  },
+  {
+   "year": 1978,
+   "event": "Louisville<ref>{{Cite web |title=1978 Louisville draws |url=https://www.atptour.com/en/scores/archive/louisville/663/1978/draws |access-date=24 March 2022 |website=atptour.com}}</ref>",
+   "W": "Harold Solomon",
+   "F": "John Alexander"
+  },
+  {
+   "year": 1978,
+   "event": "North Conway",
+   "W": "Eddie Dibbs",
+   "F": "John Alexander"
+  },
+  {
+   "year": 1978,
+   "event": "Indianapolis",
+   "W": "Jimmy Connors",
+   "F": "José Higueras"
+  },
+  {
+   "year": 1978,
+   "event": "Toronto",
+   "W": "Eddie Dibbs",
+   "F": "José Luis Clerc"
+  },
+  {
+   "year": 1978,
+   "event": "Boston",
+   "W": "Manuel Orantes",
+   "F": "Harold Solomon"
+  },
+  {
+   "year": 1978,
+   "event": "Los Angeles",
+   "W": "Arthur Ashe",
+   "F": "Brian Gottfried"
+  },
+  {
+   "year": 1978,
+   "event": "San Francisco",
+   "W": "John McEnroe",
+   "F": "Dick Stockton"
+  },
+  {
+   "year": 1978,
+   "event": "Barcelona",
+   "W": "Balázs Taróczy",
+   "F": "Ilie Năstase"
+  },
+  {
+   "year": 1978,
+   "event": "Sydney",
+   "W": "Jimmy Connors",
+   "F": "Geoff Masters"
+  },
+  {
+   "year": 1978,
+   "event": "Tokyo",
+   "W": "Björn Borg",
+   "F": "Brian Teacher"
+  },
+  {
+   "year": 1978,
+   "event": "Stockholm",
+   "W": "John McEnroe",
+   "F": "Tim Gullikson"
+  },
+  {
+   "year": 1978,
+   "event": "London",
+   "W": "John McEnroe",
+   "F": "Tim Gullikson"
+  },
+  {
+   "year": 1978,
+   "event": "Buenos Aires",
+   "W": "José Luis Clerc",
+   "F": "Víctor Pecci"
+  },
+  {
+   "year": 1978,
+   "event": "Johannesburg",
+   "W": "Tim Gullikson",
+   "F": "Harold Solomon"
+  },
+  {
+   "year": 1979,
+   "event": "Birmingham WCT",
+   "W": "Jimmy Connors",
+   "F": "Eddie Dibbs"
+  },
+  {
+   "year": 1979,
+   "event": "Philadelphia",
+   "W": "Jimmy Connors",
+   "F": "Arthur Ashe"
+  },
+  {
+   "year": 1979,
+   "event": "Richmond WCT",
+   "W": "Bjorn Borg",
+   "F": "Guillermo Vilas"
+  },
+  {
+   "year": 1979,
+   "event": "Rancho Mirage",
+   "W": "Roscoe Tanner",
+   "F": "Brian Gottfried"
+  },
+  {
+   "year": 1979,
+   "event": "Memphis",
+   "W": "Jimmy Connors",
+   "F": "Arthur Ashe"
+  },
+  {
+   "year": 1979,
+   "event": "New Orleans WCT",
+   "W": "John McEnroe",
+   "F": "Roscoe Tanner"
+  },
+  {
+   "year": 1979,
+   "event": "Milan WCT",
+   "W": "John McEnroe",
+   "F": "John Alexander (Australian politician)"
+  },
+  {
+   "year": 1979,
+   "event": "Rotterdam WCT",
+   "W": "Bjorn Borg",
+   "F": "John McEnroe"
+  },
+  {
+   "year": 1979,
+   "event": "Monte Carlo WCT",
+   "W": "Björn Borg",
+   "F": "Vitas Gerulaitis"
+  },
+  {
+   "year": 1979,
+   "event": "Houston WCT",
+   "W": "José Higueras",
+   "F": "Gene Mayer"
+  },
+  {
+   "year": 1979,
+   "event": "Las Vegas",
+   "W": "Björn Borg",
+   "F": "Jimmy Connors"
+  },
+  {
+   "year": 1979,
+   "event": "Hamburg",
+   "W": "José Higueras",
+   "F": "Harold Solomon"
+  },
+  {
+   "year": 1979,
+   "event": "Rome",
+   "W": "Vitas Gerulaitis",
+   "F": "Guillermo Vilas"
+  },
+  {
+   "year": 1979,
+   "event": "Washington",
+   "W": "Guillermo Vilas",
+   "F": "Victor Pecci"
+  },
+  {
+   "year": 1979,
+   "event": "Louisville",
+   "W": "John Alexander (Australian politician)",
+   "F": "Terry Moor"
+  },
+  {
+   "year": 1979,
+   "event": "North Conway",
+   "W": "Harold Solomon",
+   "F": "José Higueras"
+  },
+  {
+   "year": 1979,
+   "event": "Indianapolis",
+   "W": "Jimmy Connors",
+   "F": "Guillermo Vilas"
+  },
+  {
+   "year": 1979,
+   "event": "Toronto",
+   "W": "Björn Borg",
+   "F": "John McEnroe"
+  },
+  {
+   "year": 1979,
+   "event": "Boston",
+   "W": "José Higueras",
+   "F": "Hans Gildemeister"
+  },
+  {
+   "year": 1979,
+   "event": "Los Angeles",
+   "W": "Peter Fleming",
+   "F": "John McEnroe"
+  },
+  {
+   "year": 1979,
+   "event": "San Francisco",
+   "W": "John McEnroe",
+   "F": "Peter Fleming"
+  },
+  {
+   "year": 1979,
+   "event": "Barcelona",
+   "W": "Hans Gildemeister",
+   "F": "Eddie Dibbs"
+  },
+  {
+   "year": 1979,
+   "event": "Sydney",
+   "W": "Vitas Gerulaitis",
+   "F": "Guillermo Vilas"
+  },
+  {
+   "year": 1979,
+   "event": "Tokyo",
+   "W": "Björn Borg",
+   "F": "Jimmy Connors"
+  },
+  {
+   "year": 1979,
+   "event": "Stockholm",
+   "W": "John McEnroe",
+   "F": "Gene Mayer"
+  },
+  {
+   "year": 1979,
+   "event": "London",
+   "W": "John McEnroe",
+   "F": "Harold Solomon"
+  },
+  {
+   "year": 1979,
+   "event": "Buenos Aires",
+   "W": "Guillermo Vilas",
+   "F": "José Luis Clerc"
+  },
+  {
+   "year": 1979,
+   "event": "Johannesburg",
+   "W": "Andrew Pattison",
+   "F": "Victor Pecci"
+  },
+  {
+   "year": 1980,
+   "event": "Philadelphia WCT",
+   "W": "Jimmy Connors",
+   "F": "John McEnroe"
+  },
+  {
+   "year": 1980,
+   "event": "Monte Carlo",
+   "W": "Björn Borg",
+   "F": "Guillermo Vilas"
+  },
+  {
+   "year": 1980,
+   "event": "Las Vegas",
+   "W": "Björn Borg",
+   "F": "Harold Solomon"
+  },
+  {
+   "year": 1980,
+   "event": "Hamburg",
+   "W": "Harold Solomon",
+   "F": "Guillermo Vilas"
+  },
+  {
+   "year": 1980,
+   "event": "Rome",
+   "W": "Guillermo Vilas",
+   "F": "Yannick Noah"
+  },
+  {
+   "year": 1980,
+   "event": "Toronto",
+   "W": "Ivan Lendl",
+   "F": "Björn Borg"
+  },
+  {
+   "year": 1980,
+   "event": "Tokyo",
+   "W": "Jimmy Connors",
+   "F": "Tim Gullikson"
+  },
+  {
+   "year": 1980,
+   "event": "Stockholm<ref>{{cite web|title=Gene Mayer beats his Brother|url=https://news.google.com/newspapers?nid=1955&dat=19811110&id=5pdVAAAAIBAJ&pg=3132,7454498&hl=en|website=10 November 1981|publisher=The Reading Eagle Newspaper|access-date=21 March 2015}}</ref>",
+   "W": "Björn Borg",
+   "F": "John McEnroe"
+  },
+  {
+   "year": 1980,
+   "event": "London",
+   "W": "John McEnroe",
+   "F": "Gene Mayer"
+  },
+  {
+   "year": 1981,
+   "event": "Monterrey WCT",
+   "W": "Johan Kriek",
+   "F": "Vitas Gerulaitis"
+  },
+  {
+   "year": 1981,
+   "event": "Philadelphia",
+   "W": "Roscoe Tanner",
+   "F": "Wojciech Fibak"
+  },
+  {
+   "year": 1981,
+   "event": "Richmond WCT",
+   "W": "Yannick Noah",
+   "F": "Ivan Lendl"
+  },
+  {
+   "year": 1981,
+   "event": "La Quinta",
+   "W": "Jimmy Connors",
+   "F": "Ivan Lendl"
+  },
+  {
+   "year": 1981,
+   "event": "Memphis",
+   "W": "Gene Mayer",
+   "F": "Roscoe Tanner"
+  },
+  {
+   "year": 1981,
+   "event": "Brussels WCT",
+   "W": "Jimmy Connors",
+   "F": "Brian Gottfried"
+  },
+  {
+   "year": 1981,
+   "event": "Rotterdam WCT",
+   "W": "Jimmy Connors",
+   "F": "Gene Mayer"
+  },
+  {
+   "year": 1981,
+   "event": "Milan WCT",
+   "W": "John McEnroe",
+   "F": "Björn Borg"
+  },
+  {
+   "year": 1981,
+   "event": "Frankfurt WCT",
+   "W": "John McEnroe",
+   "F": "Tomáš Šmíd"
+  },
+  {
+   "year": 1981,
+   "event": "Houston WCT",
+   "W": "Guillermo Vilas",
+   "F": "Sammy Giammalva"
+  },
+  {
+   "year": 1981,
+   "event": "Las Vegas",
+   "W": "Ivan Lendl",
+   "F": "Harold Solomon"
+  },
+  {
+   "year": 1981,
+   "event": "Hamburg",
+   "W": "Peter McNamara",
+   "F": "Jimmy Connors"
+  },
+  {
+   "year": 1981,
+   "event": "Rome",
+   "W": "José Luis Clerc",
+   "F": "Víctor Pecci"
+  },
+  {
+   "year": 1981,
+   "event": "Boston",
+   "W": "José Luis Clerc",
+   "F": "Hans Gildemeister"
+  },
+  {
+   "year": 1981,
+   "event": "Washington",
+   "W": "José Luis Clerc",
+   "F": "Guillermo Vilas"
+  },
+  {
+   "year": 1981,
+   "event": "North Conway",
+   "W": "José Luis Clerc",
+   "F": "Guillermo Vilas"
+  },
+  {
+   "year": 1981,
+   "event": "Indianapolis",
+   "W": "José Luis Clerc",
+   "F": "Ivan Lendl"
+  },
+  {
+   "year": 1981,
+   "event": "Montreal",
+   "W": "Ivan Lendl",
+   "F": "Eliot Teltscher"
+  },
+  {
+   "year": 1981,
+   "event": "Cincinnati",
+   "W": "John McEnroe",
+   "F": "Chris Lewis"
+  },
+  {
+   "year": 1981,
+   "event": "San Francisco",
+   "W": "Eliot Teltscher",
+   "F": "Brian Teacher"
+  },
+  {
+   "year": 1981,
+   "event": "Barcelona",
+   "W": "Ivan Lendl",
+   "F": "Guillermo Vilas"
+  },
+  {
+   "year": 1981,
+   "event": "Sydney",
+   "W": "John McEnroe",
+   "F": "Roscoe Tanner"
+  },
+  {
+   "year": 1981,
+   "event": "Tokyo",
+   "W": "Vincent Van Patten",
+   "F": "Mark Edmondson"
+  },
+  {
+   "year": 1981,
+   "event": "Stockholm",
+   "W": "Gene Mayer",
+   "F": "Sandy Mayer"
+  },
+  {
+   "year": 1981,
+   "event": "London",
+   "W": "Jimmy Connors",
+   "F": "John McEnroe"
+  },
+  {
+   "year": 1981,
+   "event": "Buenos Aires",
+   "W": "Ivan Lendl",
+   "F": "Guillermo Vilas"
+  },
+  {
+   "year": 1981,
+   "event": "Johannesburg",
+   "W": "Vitas Gerulaitis",
+   "F": "Jeff Borowiak"
+  },
+  {
+   "year": 1982,
+   "event": "Philadelphia",
+   "W": "John McEnroe",
+   "F": "Jimmy Connors"
+  },
+  {
+   "year": 1982,
+   "event": "Denver WCT",
+   "W": "John Sadri",
+   "F": "Andrés Gómez"
+  },
+  {
+   "year": 1982,
+   "event": "Memphis",
+   "W": "Johan Kriek",
+   "F": "John McEnroe"
+  },
+  {
+   "year": 1982,
+   "event": "La Quinta",
+   "W": "Yannick Noah",
+   "F": "Ivan Lendl"
+  },
+  {
+   "year": 1982,
+   "event": "Monterrey",
+   "W": "Jimmy Connors",
+   "F": "Johan Kriek"
+  },
+  {
+   "year": 1982,
+   "event": "Brussels",
+   "W": "Vitas Gerulaitis",
+   "F": "Mats Wilander"
+  },
+  {
+   "year": 1982,
+   "event": "Rotterdam",
+   "W": "Guillermo Vilas",
+   "F": "Jimmy Connors"
+  },
+  {
+   "year": 1982,
+   "event": "Milan",
+   "W": "Guillermo Vilas",
+   "F": "Jimmy Connors"
+  },
+  {
+   "year": 1982,
+   "event": "Frankfurt",
+   "W": "Ivan Lendl",
+   "F": "Peter McNamara"
+  },
+  {
+   "year": 1982,
+   "event": "Monte Carlo",
+   "W": "Guillermo Vilas",
+   "F": "Ivan Lendl"
+  },
+  {
+   "year": 1982,
+   "event": "Los Angeles",
+   "W": "Jimmy Connors",
+   "F": "Mel Purcell"
+  },
+  {
+   "year": 1982,
+   "event": "Las Vegas",
+   "W": "Jimmy Connors",
+   "F": "Gene Mayer"
+  },
+  {
+   "year": 1982,
+   "event": "Madrid",
+   "W": "Guillermo Vilas",
+   "F": "Ivan Lendl"
+  },
+  {
+   "year": 1982,
+   "event": "Hamburg",
+   "W": "José Higueras",
+   "F": "Peter McNamara"
+  },
+  {
+   "year": 1982,
+   "event": "Rome",
+   "W": "Andrés Gómez",
+   "F": "Eliot Teltscher"
+  },
+  {
+   "year": 1982,
+   "event": "Boston",
+   "W": "Guillermo Vilas",
+   "F": "Mel Purcell"
+  },
+  {
+   "year": 1982,
+   "event": "Washington, D.C.",
+   "W": "Ivan Lendl",
+   "F": "Jimmy Arias"
+  },
+  {
+   "year": 1982,
+   "event": "North Conway",
+   "W": "Ivan Lendl",
+   "F": "José Higueras"
+  },
+  {
+   "year": 1982,
+   "event": "Indianapolis",
+   "W": "José Higueras",
+   "F": "Jimmy Arias"
+  },
+  {
+   "year": 1982,
+   "event": "Toronto",
+   "W": "Vitas Gerulaitis",
+   "F": "Ivan Lendl"
+  },
+  {
+   "year": 1982,
+   "event": "Cincinnati",
+   "W": "Ivan Lendl",
+   "F": "Steve Denton"
+  },
+  {
+   "year": 1982,
+   "event": "San Francisco",
+   "W": "John McEnroe",
+   "F": "Jimmy Connors"
+  },
+  {
+   "year": 1982,
+   "event": "Barcelona",
+   "W": "Mats Wilander",
+   "F": "Guillermo Vilas"
+  },
+  {
+   "year": 1982,
+   "event": "Sydney",
+   "W": "John McEnroe",
+   "F": "Gene Mayer"
+  },
+  {
+   "year": 1982,
+   "event": "Tokyo",
+   "W": "John McEnroe",
+   "F": "Peter McNamara"
+  },
+  {
+   "year": 1982,
+   "event": "Stockholm",
+   "W": "Henri Leconte",
+   "F": "Mats Wilander"
+  },
+  {
+   "year": 1982,
+   "event": "London",
+   "W": "John McEnroe",
+   "F": "Brian Gottfried"
+  },
+  {
+   "year": 1982,
+   "event": "São Paulo",
+   "W": "José Luis Clerc",
+   "F": "Marcos Hocevar"
+  },
+  {
+   "year": 1982,
+   "event": "Johannesburg",
+   "W": "Vitas Gerulaitis",
+   "F": "Guillermo Vilas"
+  },
+  {
+   "year": 1983,
+   "event": "Philadelphia",
+   "W": "John McEnroe",
+   "F": "Ivan Lendl"
+  },
+  {
+   "year": 1983,
+   "event": "Memphis",
+   "W": "Jimmy Connors",
+   "F": "Gene Mayer"
+  },
+  {
+   "year": 1983,
+   "event": "La Quinta",
+   "W": "José Higueras",
+   "F": "Eliot Teltscher"
+  },
+  {
+   "year": 1983,
+   "event": "Monte Carlo",
+   "W": "Mats Wilander",
+   "F": "Mel Purcell"
+  },
+  {
+   "year": 1983,
+   "event": "Forest Hills WCT",
+   "W": "John McEnroe",
+   "F": "Vitas Gerulaitis"
+  },
+  {
+   "year": 1983,
+   "event": "Hamburg",
+   "W": "Yannick Noah",
+   "F": "José Higueras"
+  },
+  {
+   "year": 1983,
+   "event": "Rome",
+   "W": "Jimmy Arias",
+   "F": "José Higueras"
+  },
+  {
+   "year": 1983,
+   "event": "Montreal",
+   "W": "Ivan Lendl",
+   "F": "Anders Järryd"
+  },
+  {
+   "year": 1983,
+   "event": "Cincinnati",
+   "W": "Mats Wilander",
+   "F": "John McEnroe"
+  },
+  {
+   "year": 1983,
+   "event": "Tokyo",
+   "W": "Ivan Lendl",
+   "F": "Scott Davis"
+  },
+  {
+   "year": 1983,
+   "event": "London",
+   "W": "John McEnroe",
+   "F": "Jimmy Connors"
+  },
+  {
+   "year": 1984,
+   "event": "Philadelphia",
+   "W": "John McEnroe",
+   "F": "Ivan Lendl"
+  },
+  {
+   "year": 1984,
+   "event": "La Quinta",
+   "W": "Jimmy Connors",
+   "F": "Yannick Noah"
+  },
+  {
+   "year": 1984,
+   "event": "Madrid",
+   "W": "John McEnroe",
+   "F": "Tomáš Šmíd"
+  },
+  {
+   "year": 1984,
+   "event": "Monte Carlo",
+   "W": "Henrik Sundström",
+   "F": "Mats Wilander"
+  },
+  {
+   "year": 1984,
+   "event": "Forest Hills WCT",
+   "W": "John McEnroe",
+   "F": "Ivan Lendl"
+  },
+  {
+   "year": 1984,
+   "event": "Hamburg",
+   "W": "Juan Aguilera",
+   "F": "Henrik Sundström"
+  },
+  {
+   "year": 1984,
+   "event": "Rome",
+   "W": "Andrés Gómez",
+   "F": "Aaron Krickstein"
+  },
+  {
+   "year": 1984,
+   "event": "Toronto",
+   "W": "John McEnroe",
+   "F": "Vitas Gerulaitis"
+  },
+  {
+   "year": 1984,
+   "event": "Cincinnati",
+   "W": "Mats Wilander",
+   "F": "Anders Järryd"
+  },
+  {
+   "year": 1984,
+   "event": "Tokyo",
+   "W": "Jimmy Connors",
+   "F": "Ivan Lendl"
+  },
+  {
+   "year": 1984,
+   "event": "Stockholm",
+   "W": "John McEnroe",
+   "F": "Mats Wilander"
+  },
+  {
+   "year": 1985,
+   "event": "Philadelphia",
+   "W": "John McEnroe",
+   "F": "Miloslav Mečíř"
+  },
+  {
+   "year": 1985,
+   "event": "Miami",
+   "W": "Tim Mayotte",
+   "F": "Scott Davis"
+  },
+  {
+   "year": 1985,
+   "event": "Monte Carlo",
+   "W": "Ivan Lendl",
+   "F": "Mats Wilander"
+  },
+  {
+   "year": 1985,
+   "event": "Hamburg",
+   "W": "Miloslav Mečíř",
+   "F": "Henrik Sundström"
+  },
+  {
+   "year": 1985,
+   "event": "Forest Hills WCT",
+   "W": "Ivan Lendl",
+   "F": "John McEnroe"
+  },
+  {
+   "year": 1985,
+   "event": "Rome",
+   "W": "Yannick Noah",
+   "F": "Miloslav Mečíř"
+  },
+  {
+   "year": 1985,
+   "event": "Montreal",
+   "W": "John McEnroe",
+   "F": "Ivan Lendl"
+  },
+  {
+   "year": 1985,
+   "event": "Cincinnati",
+   "W": "Boris Becker",
+   "F": "Mats Wilander"
+  },
+  {
+   "year": 1985,
+   "event": "Los Angeles",
+   "W": "Paul Annacone",
+   "F": "Stefan Edberg"
+  },
+  {
+   "year": 1985,
+   "event": "Tokyo",
+   "W": "Ivan Lendl",
+   "F": "Mats Wilander"
+  },
+  {
+   "year": 1985,
+   "event": "Stockholm",
+   "W": "John McEnroe",
+   "F": "Anders Järryd"
+  },
+  {
+   "year": 1986,
+   "event": "Philadelphia",
+   "W": "Ivan Lendl",
+   "F": "Tim Mayotte"
+  },
+  {
+   "year": 1986,
+   "event": "Miami",
+   "W": "Ivan Lendl",
+   "F": "Mats Wilander"
+  },
+  {
+   "year": 1986,
+   "event": "Monte Carlo",
+   "W": "Joakim Nyström",
+   "F": "Yannick Noah"
+  },
+  {
+   "year": 1986,
+   "event": "Rome",
+   "W": "Ivan Lendl",
+   "F": "Emilio Sánchez"
+  },
+  {
+   "year": 1986,
+   "event": "Toronto",
+   "W": "Boris Becker",
+   "F": "Stefan Edberg"
+  },
+  {
+   "year": 1986,
+   "event": "Cincinnati",
+   "W": "Mats Wilander",
+   "F": "Jimmy Connors"
+  },
+  {
+   "year": 1986,
+   "event": "Hamburg",
+   "W": "Henri Leconte",
+   "F": "Miloslav Mečíř"
+  },
+  {
+   "year": 1986,
+   "event": "Tokyo",
+   "W": "Boris Becker",
+   "F": "Stefan Edberg"
+  },
+  {
+   "year": 1986,
+   "event": "Stockholm",
+   "W": "Stefan Edberg",
+   "F": "Mats Wilander"
+  },
+  {
+   "year": 1987,
+   "event": "Indian Wells",
+   "W": "Boris Becker",
+   "F": "Stefan Edberg"
+  },
+  {
+   "year": 1987,
+   "event": "Miami",
+   "W": "Miloslav Mečíř",
+   "F": "Ivan Lendl"
+  },
+  {
+   "year": 1987,
+   "event": "Monte Carlo",
+   "W": "Mats Wilander",
+   "F": "Jimmy Arias"
+  },
+  {
+   "year": 1987,
+   "event": "Hamburg",
+   "W": "Ivan Lendl",
+   "F": "Miloslav Mečíř"
+  },
+  {
+   "year": 1987,
+   "event": "Rome",
+   "W": "Mats Wilander",
+   "F": "Martín Jaite"
+  },
+  {
+   "year": 1987,
+   "event": "Montreal",
+   "W": "Ivan Lendl",
+   "F": "Stefan Edberg"
+  },
+  {
+   "year": 1987,
+   "event": "Cincinnati",
+   "W": "Stefan Edberg",
+   "F": "Boris Becker"
+  },
+  {
+   "year": 1987,
+   "event": "Tokyo",
+   "W": "Stefan Edberg",
+   "F": "Ivan Lendl"
+  },
+  {
+   "year": 1987,
+   "event": "Stockholm",
+   "W": "Stefan Edberg",
+   "F": "Jonas Svensson"
+  },
+  {
+   "year": 1988,
+   "event": "Rotterdam",
+   "W": "Stefan Edberg",
+   "F": "Miloslav Mečíř"
+  },
+  {
+   "year": 1988,
+   "event": "Milan",
+   "W": "Yannick Noah",
+   "F": "Jimmy Connors"
+  },
+  {
+   "year": 1988,
+   "event": "Memphis",
+   "W": "Andre Agassi",
+   "F": "Mikael Pernfors"
+  },
+  {
+   "year": 1988,
+   "event": "Philadelphia",
+   "W": "Tim Mayotte",
+   "F": "John Fitzgerald"
+  },
+  {
+   "year": 1988,
+   "event": "Indian Wells",
+   "W": "Boris Becker",
+   "F": "Emilio Sánchez"
+  },
+  {
+   "year": 1988,
+   "event": "Miami",
+   "W": "Mats Wilander",
+   "F": "Jimmy Connors"
+  },
+  {
+   "year": 1988,
+   "event": "Monte Carlo",
+   "W": "Ivan Lendl",
+   "F": "Martín Jaite"
+  },
+  {
+   "year": 1988,
+   "event": "Hamburg",
+   "W": "Kent Carlsson",
+   "F": "Henri Leconte"
+  },
+  {
+   "year": 1988,
+   "event": "Rome",
+   "W": "Ivan Lendl",
+   "F": "Guillermo Pérez Roldán"
+  },
+  {
+   "year": 1988,
+   "event": "Toronto",
+   "W": "Ivan Lendl",
+   "F": "Kevin Curren"
+  },
+  {
+   "year": 1988,
+   "event": "Cincinnati",
+   "W": "Mats Wilander",
+   "F": "Stefan Edberg"
+  },
+  {
+   "year": 1988,
+   "event": "Tokyo",
+   "W": "Boris Becker",
+   "F": "John Fitzgerald"
+  },
+  {
+   "year": 1988,
+   "event": "Stockholm",
+   "W": "Boris Becker",
+   "F": "Peter Lundgren"
+  },
+  {
+   "year": 1989,
+   "event": "Rotterdam",
+   "W": "Jakob Hlasek",
+   "F": "Anders Järryd"
+  },
+  {
+   "year": 1989,
+   "event": "Memphis",
+   "W": "Brad Gilbert",
+   "F": "Johan Kriek"
+  },
+  {
+   "year": 1989,
+   "event": "Milan",
+   "W": "Boris Becker",
+   "F": "Alexander Volkov"
+  },
+  {
+   "year": 1989,
+   "event": "Philadelphia",
+   "W": "Boris Becker",
+   "F": "Tim Mayotte"
+  },
+  {
+   "year": 1989,
+   "event": "Scottsdale",
+   "W": "Ivan Lendl",
+   "F": "Stefan Edberg"
+  },
+  {
+   "year": 1989,
+   "event": "Indian Wells",
+   "W": "Miloslav Mečíř",
+   "F": "Yannick Noah"
+  },
+  {
+   "year": 1989,
+   "event": "Miami",
+   "W": "Ivan Lendl",
+   "F": "Thomas Muster"
+  },
+  {
+   "year": 1989,
+   "event": "Tokyo",
+   "W": "Stefan Edberg",
+   "F": "Ivan Lendl"
+  },
+  {
+   "year": 1989,
+   "event": "Monte Carlo",
+   "W": "Alberto Mancini",
+   "F": "Boris Becker"
+  },
+  {
+   "year": 1989,
+   "event": "New York",
+   "W": "Ivan Lendl",
+   "F": "Jaime Yzaga"
+  },
+  {
+   "year": 1989,
+   "event": "Hamburg",
+   "W": "Ivan Lendl",
+   "F": "Horst Skoff"
+  },
+  {
+   "year": 1989,
+   "event": "Rome",
+   "W": "Alberto Mancini",
+   "F": "Andre Agassi"
+  },
+  {
+   "year": 1989,
+   "event": "Boston",
+   "W": "Andrés Gómez",
+   "F": "Mats Wilander"
+  },
+  {
+   "year": 1989,
+   "event": "Washington, D.C.",
+   "W": "Tim Mayotte",
+   "F": "Brad Gilbert"
+  },
+  {
+   "year": 1989,
+   "event": "Stratton Mountain",
+   "W": "Brad Gilbert",
+   "F": "Jim Pugh"
+  },
+  {
+   "year": 1989,
+   "event": "Indianapolis",
+   "W": "John McEnroe",
+   "F": "Jay Berger"
+  },
+  {
+   "year": 1989,
+   "event": "Montreal",
+   "W": "Ivan Lendl",
+   "F": "John McEnroe"
+  },
+  {
+   "year": 1989,
+   "event": "Cincinnati",
+   "W": "Brad Gilbert",
+   "F": "Stefan Edberg"
+  },
+  {
+   "year": 1989,
+   "event": "Barcelona",
+   "W": "Andrés Gómez",
+   "F": "Horst Skoff"
+  },
+  {
+   "year": 1989,
+   "event": "Los Angeles",
+   "W": "Aaron Krickstein",
+   "F": "Michael Chang"
+  },
+  {
+   "year": 1989,
+   "event": "San Francisco",
+   "W": "Brad Gilbert",
+   "F": "Anders Järryd"
+  },
+  {
+   "year": 1989,
+   "event": "Orlando",
+   "W": "Andre Agassi",
+   "F": "Brad Gilbert"
+  },
+  {
+   "year": 1989,
+   "event": "Sydney",
+   "W": "Ivan Lendl",
+   "F": "Lars-Anders Wahlgren"
+  },
+  {
+   "year": 1989,
+   "event": "Tokyo",
+   "W": "Aaron Krickstein",
+   "F": "Carl-Uwe Steeb"
+  },
+  {
+   "year": 1989,
+   "event": "Paris",
+   "W": "Boris Becker",
+   "F": "Stefan Edberg"
+  },
+  {
+   "year": 1989,
+   "event": "Stockholm",
+   "W": "Ivan Lendl",
+   "F": "Magnus Gustafsson"
+  },
+  {
+   "year": 1989,
+   "event": "London",
+   "W": "Michael Chang",
+   "F": "Guy Forget"
+  },
+  {
+   "year": 1989,
+   "event": "Johannesburg",
+   "W": "Christo van Rensburg",
+   "F": "Paul Chamberlin"
+  }
+ ]
+}

@@ -1,0 +1,983 @@
+{
+ "source": "en.wikipedia.org, CC BY-SA 4.0",
+ "players": {
+  "Agnieszka Radwańska": {
+   "title": "Agnieszka Radwańska",
+   "titles": 20,
+   "titlesOpenEraStated": false,
+   "best": 2
+  },
+  "Ai Sugiyama": {
+   "title": "Ai Sugiyama",
+   "titles": 6,
+   "titlesOpenEraStated": false,
+   "best": 8
+  },
+  "Alicia Molik": {
+   "title": "Alicia Molik",
+   "titles": 5,
+   "titlesOpenEraStated": false,
+   "best": 8
+  },
+  "Amanda Anisimova": {
+   "title": "Amanda Anisimova",
+   "titles": 4,
+   "titlesOpenEraStated": false,
+   "best": 3
+  },
+  "Amanda Coetzer": {
+   "title": "Amanda Coetzer",
+   "titles": 9,
+   "titlesOpenEraStated": false,
+   "best": 3
+  },
+  "Amélie Mauresmo": {
+   "title": "Amélie Mauresmo",
+   "titles": 25,
+   "titlesOpenEraStated": false,
+   "best": 1
+  },
+  "Ana Ivanovic": {
+   "title": "Ana Ivanovic",
+   "titles": 15,
+   "titlesOpenEraStated": false,
+   "best": 1
+  },
+  "Anastasia Myskina": {
+   "title": "Anastasia Myskina",
+   "titles": 10,
+   "titlesOpenEraStated": false,
+   "best": 2
+  },
+  "Anastasia Pavlyuchenkova": {
+   "title": "Anastasia Pavlyuchenkova",
+   "titles": 12,
+   "titlesOpenEraStated": false,
+   "best": 11
+  },
+  "Andrea Jaeger": {
+   "title": "Andrea Jaeger",
+   "titles": 10,
+   "titlesOpenEraStated": false,
+   "best": 2
+  },
+  "Andrea Petkovic": {
+   "title": "Andrea Petkovic",
+   "titles": 7,
+   "titlesOpenEraStated": false,
+   "best": 9
+  },
+  "Anett Kontaveit": {
+   "title": "Anett Kontaveit",
+   "titles": 6,
+   "titlesOpenEraStated": false,
+   "best": 2
+  },
+  "Angelique Kerber": {
+   "title": "Angelique Kerber",
+   "titles": 14,
+   "titlesOpenEraStated": false,
+   "best": 1
+  },
+  "Anke Huber": {
+   "title": "Anke Huber",
+   "titles": 12,
+   "titlesOpenEraStated": false,
+   "best": 4
+  },
+  "Ann Haydon-Jones": {
+   "title": "Ann Jones (tennis)",
+   "titles": 0,
+   "titlesOpenEraStated": false,
+   "best": 2
+  },
+  "Anna Chakvetadze": {
+   "title": "Anna Chakvetadze",
+   "titles": 8,
+   "titlesOpenEraStated": false,
+   "best": 5
+  },
+  "Anna Kournikova": {
+   "title": "Anna Kournikova",
+   "titles": 0,
+   "titlesOpenEraStated": false,
+   "best": 8
+  },
+  "Arantxa Sánchez Vicario": {
+   "title": "Arantxa Sánchez Vicario",
+   "titles": 29,
+   "titlesOpenEraStated": false,
+   "best": 1
+  },
+  "Aravane Rezaï": {
+   "title": "Aravane Rezaï",
+   "titles": 4,
+   "titlesOpenEraStated": false,
+   "best": 15
+  },
+  "Aryna Sabalenka": {
+   "title": "Aryna Sabalenka",
+   "titles": 24,
+   "titlesOpenEraStated": false,
+   "best": 1
+  },
+  "Ashleigh Barty": {
+   "title": "Ashleigh Barty",
+   "titles": 15,
+   "titlesOpenEraStated": false,
+   "best": 1
+  },
+  "Barbara Jordan": {
+   "title": "Barbara Jordan (tennis)",
+   "titles": 55,
+   "titlesOpenEraStated": false,
+   "best": 55
+  },
+  "Barbara Paulus": {
+   "title": "Barbara Paulus",
+   "titles": 6,
+   "titlesOpenEraStated": false,
+   "best": 10
+  },
+  "Barbara Potter": {
+   "title": "Barbara Potter",
+   "titles": 6,
+   "titlesOpenEraStated": false,
+   "best": 7
+  },
+  "Barbara Schett": {
+   "title": "Barbara Schett",
+   "titles": 3,
+   "titlesOpenEraStated": false,
+   "best": 7
+  },
+  "Barbora Krejčíková": {
+   "title": "Barbora Krejčíková",
+   "titles": 9,
+   "titlesOpenEraStated": false,
+   "best": 2
+  },
+  "Belinda Bencic": {
+   "title": "Belinda Bencic",
+   "titles": 10,
+   "titlesOpenEraStated": false,
+   "best": 4
+  },
+  "Betsy Nagelsen": {
+   "title": "Betsy Nagelsen",
+   "titles": 3,
+   "titlesOpenEraStated": false,
+   "best": 23
+  },
+  "Bettina Bunge": {
+   "title": "Bettina Bunge",
+   "titles": 4,
+   "titlesOpenEraStated": false,
+   "best": 6
+  },
+  "Betty Stöve": {
+   "title": "Betty Stöve",
+   "titles": 1,
+   "titlesOpenEraStated": false,
+   "best": 5
+  },
+  "Bianca Andreescu": {
+   "title": "Bianca Andreescu",
+   "titles": 3,
+   "titlesOpenEraStated": false,
+   "best": 4
+  },
+  "Billie Jean King": {
+   "title": "Billie Jean King",
+   "titles": 67,
+   "titlesOpenEraStated": true,
+   "best": 1
+  },
+  "Bonnie Gadusek": {
+   "title": "Bonnie Gadusek",
+   "titles": 5,
+   "titlesOpenEraStated": false,
+   "best": 8
+  },
+  "Camila Giorgi": {
+   "title": "Camila Giorgi",
+   "titles": 4,
+   "titlesOpenEraStated": false,
+   "best": 26
+  },
+  "Carla Suárez Navarro": {
+   "title": "Carla Suárez Navarro",
+   "titles": 2,
+   "titlesOpenEraStated": false,
+   "best": 6
+  },
+  "Caroline Garcia": {
+   "title": "Caroline Garcia",
+   "titles": 11,
+   "titlesOpenEraStated": false,
+   "best": 4
+  },
+  "Caroline Wozniacki": {
+   "title": "Caroline Wozniacki",
+   "titles": 30,
+   "titlesOpenEraStated": false,
+   "best": 1
+  },
+  "Chanda Rubin": {
+   "title": "Chanda Rubin",
+   "titles": 7,
+   "titlesOpenEraStated": false,
+   "best": 6
+  },
+  "Chris Evert": {
+   "title": "Chris Evert",
+   "titles": 157,
+   "titlesOpenEraStated": false,
+   "best": 1
+  },
+  "Chris O'Neil": {
+   "title": "Chris O'Neil (tennis)",
+   "titles": 1,
+   "titlesOpenEraStated": false,
+   "best": 80
+  },
+  "Claudia Kohde-Kilsch": {
+   "title": "Claudia Kohde-Kilsch",
+   "titles": 8,
+   "titlesOpenEraStated": false,
+   "best": 4
+  },
+  "CoCo Vandeweghe": {
+   "title": "CoCo Vandeweghe",
+   "titles": 2,
+   "titlesOpenEraStated": false,
+   "best": 9
+  },
+  "Coco Gauff": {
+   "title": "Coco Gauff",
+   "titles": 12,
+   "titlesOpenEraStated": false,
+   "best": 2
+  },
+  "Conchita Martínez": {
+   "title": "Conchita Martínez",
+   "titles": 33,
+   "titlesOpenEraStated": false,
+   "best": 2
+  },
+  "Daniela Hantuchová": {
+   "title": "Daniela Hantuchová",
+   "titles": 7,
+   "titlesOpenEraStated": false,
+   "best": 5
+  },
+  "Danielle Collins": {
+   "title": "Danielle Collins",
+   "titles": 4,
+   "titlesOpenEraStated": false,
+   "best": 7
+  },
+  "Daria Kasatkina": {
+   "title": "Daria Kasatkina",
+   "titles": 8,
+   "titlesOpenEraStated": false,
+   "best": 8
+  },
+  "Dianne Fromholtz": {
+   "title": "Dianne Fromholtz",
+   "titles": 8,
+   "titlesOpenEraStated": false,
+   "best": 4
+  },
+  "Dinara Safina": {
+   "title": "Dinara Safina",
+   "titles": 12,
+   "titlesOpenEraStated": false,
+   "best": 1
+  },
+  "Dominika Cibulková": {
+   "title": "Dominika Cibulková",
+   "titles": 8,
+   "titlesOpenEraStated": false,
+   "best": 4
+  },
+  "Donna Vekić": {
+   "title": "Donna Vekić",
+   "titles": 5,
+   "titlesOpenEraStated": false,
+   "best": 17
+  },
+  "Ekaterina Alexandrova": {
+   "title": "Ekaterina Alexandrova",
+   "titles": 5,
+   "titlesOpenEraStated": false,
+   "best": 10
+  },
+  "Elena Dementieva": {
+   "title": "Elena Dementieva",
+   "titles": 16,
+   "titlesOpenEraStated": false,
+   "best": 3
+  },
+  "Elena Rybakina": {
+   "title": "Elena Rybakina",
+   "titles": 15,
+   "titlesOpenEraStated": false,
+   "best": 1
+  },
+  "Elena Vesnina": {
+   "title": "Elena Vesnina",
+   "titles": 3,
+   "titlesOpenEraStated": false,
+   "best": 13
+  },
+  "Elina Svitolina": {
+   "title": "Elina Svitolina",
+   "titles": 20,
+   "titlesOpenEraStated": false,
+   "best": 3
+  },
+  "Emma Navarro": {
+   "title": "Emma Navarro",
+   "titles": 3,
+   "titlesOpenEraStated": false,
+   "best": 8
+  },
+  "Emma Raducanu": {
+   "title": "Emma Raducanu",
+   "titles": 1,
+   "titlesOpenEraStated": false,
+   "best": 10
+  },
+  "Eugenie Bouchard": {
+   "title": "Eugenie Bouchard",
+   "titles": 1,
+   "titlesOpenEraStated": false,
+   "best": 5
+  },
+  "Evonne Goolagong Cawley": {
+   "title": "Evonne Goolagong Cawley",
+   "titles": 86,
+   "titlesOpenEraStated": false,
+   "best": 1
+  },
+  "Flavia Pennetta": {
+   "title": "Flavia Pennetta",
+   "titles": 11,
+   "titlesOpenEraStated": false,
+   "best": 6
+  },
+  "Florența Mihai": {
+   "title": "Florența Mihai",
+   "titles": 1,
+   "titlesOpenEraStated": false,
+   "best": 29
+  },
+  "Francesca Schiavone": {
+   "title": "Francesca Schiavone",
+   "titles": 8,
+   "titlesOpenEraStated": false,
+   "best": 4
+  },
+  "Françoise Dürr": {
+   "title": "Françoise Dürr",
+   "titles": 50,
+   "titlesOpenEraStated": false,
+   "best": 3
+  },
+  "Gabriela Sabatini": {
+   "title": "Gabriela Sabatini",
+   "titles": 27,
+   "titlesOpenEraStated": false,
+   "best": 3
+  },
+  "Garbiñe Muguruza": {
+   "title": "Garbiñe Muguruza",
+   "titles": 10,
+   "titlesOpenEraStated": false,
+   "best": 1
+  },
+  "Greer Stevens": {
+   "title": "Greer Stevens",
+   "titles": 4,
+   "titlesOpenEraStated": false,
+   "best": 7
+  },
+  "Hana Mandlíková": {
+   "title": "Hana Mandlíková",
+   "titles": 27,
+   "titlesOpenEraStated": false,
+   "best": 3
+  },
+  "Helen Gourlay": {
+   "title": "Helen Gourlay",
+   "titles": 12,
+   "titlesOpenEraStated": false,
+   "best": 12
+  },
+  "Helen Gourlay Cawley": {
+   "title": "Helen Gourlay",
+   "titles": 12,
+   "titlesOpenEraStated": false,
+   "best": 12
+  },
+  "Helena Suková": {
+   "title": "Helena Suková",
+   "titles": 10,
+   "titlesOpenEraStated": false,
+   "best": 4
+  },
+  "Helga Niessen Masthoff": {
+   "title": "Helga Niessen Masthoff",
+   "titles": 6,
+   "titlesOpenEraStated": false,
+   "best": 6
+  },
+  "Iga Świątek": {
+   "title": "Iga Świątek",
+   "titles": 26,
+   "titlesOpenEraStated": false,
+   "best": 1
+  },
+  "Irina Spîrlea": {
+   "title": "Irina Spîrlea",
+   "titles": 4,
+   "titlesOpenEraStated": false,
+   "best": 7
+  },
+  "Iva Majoli": {
+   "title": "Iva Majoli",
+   "titles": 8,
+   "titlesOpenEraStated": false,
+   "best": 4
+  },
+  "Jana Novotná": {
+   "title": "Jana Novotná",
+   "titles": 24,
+   "titlesOpenEraStated": false,
+   "best": 2
+  },
+  "Jasmine Paolini": {
+   "title": "Jasmine Paolini",
+   "titles": 3,
+   "titlesOpenEraStated": false,
+   "best": 4
+  },
+  "Jelena Dokić": {
+   "title": "Jelena Dokic",
+   "titles": 6,
+   "titlesOpenEraStated": false,
+   "best": 4
+  },
+  "Jelena Janković": {
+   "title": "Jelena Janković",
+   "titles": 15,
+   "titlesOpenEraStated": false,
+   "best": 1
+  },
+  "Jennifer Brady": {
+   "title": "Jennifer Brady",
+   "titles": 1,
+   "titlesOpenEraStated": false,
+   "best": 13
+  },
+  "Jennifer Capriati": {
+   "title": "Jennifer Capriati",
+   "titles": 14,
+   "titlesOpenEraStated": false,
+   "best": 1
+  },
+  "Jessica Pegula": {
+   "title": "Jessica Pegula",
+   "titles": 11,
+   "titlesOpenEraStated": false,
+   "best": 3
+  },
+  "Jeļena Ostapenko": {
+   "title": "Jeļena Ostapenko",
+   "titles": 9,
+   "titlesOpenEraStated": false,
+   "best": 5
+  },
+  "Jo Durie": {
+   "title": "Jo Durie",
+   "titles": 2,
+   "titlesOpenEraStated": false,
+   "best": 5
+  },
+  "Johanna Konta": {
+   "title": "Johanna Konta",
+   "titles": 4,
+   "titlesOpenEraStated": false,
+   "best": 4
+  },
+  "Judy Tegart-Dalton": {
+   "title": "Judy Tegart-Dalton",
+   "titles": 0,
+   "titlesOpenEraStated": false,
+   "best": 7
+  },
+  "Julie Halard-Decugis": {
+   "title": "Julie Halard-Decugis",
+   "titles": null,
+   "titlesOpenEraStated": false,
+   "best": null
+  },
+  "Justine Henin": {
+   "title": "Justine Henin",
+   "titles": 43,
+   "titlesOpenEraStated": false,
+   "best": 1
+  },
+  "Karolína Muchová": {
+   "title": "Karolína Muchová",
+   "titles": 3,
+   "titlesOpenEraStated": false,
+   "best": 6
+  },
+  "Karolína Plíšková": {
+   "title": "Karolína Plíšková",
+   "titles": 17,
+   "titlesOpenEraStated": false,
+   "best": 1
+  },
+  "Katerina Maleeva": {
+   "title": "Katerina Maleeva",
+   "titles": 11,
+   "titlesOpenEraStated": false,
+   "best": 6
+  },
+  "Kathy Jordan": {
+   "title": "Kathy Jordan",
+   "titles": 3,
+   "titlesOpenEraStated": false,
+   "best": 5
+  },
+  "Kathy Rinaldi": {
+   "title": "Kathy Rinaldi",
+   "titles": 3,
+   "titlesOpenEraStated": false,
+   "best": 7
+  },
+  "Kerry Melville": {
+   "title": "Kerry Melville",
+   "titles": 22,
+   "titlesOpenEraStated": false,
+   "best": 7
+  },
+  "Kerry Melville Reid": {
+   "title": "Kerry Melville",
+   "titles": 22,
+   "titlesOpenEraStated": false,
+   "best": 7
+  },
+  "Kiki Bertens": {
+   "title": "Kiki Bertens",
+   "titles": 10,
+   "titlesOpenEraStated": false,
+   "best": 4
+  },
+  "Kim Clijsters": {
+   "title": "Kim Clijsters",
+   "titles": 41,
+   "titlesOpenEraStated": false,
+   "best": 1
+  },
+  "Kimiko Date": {
+   "title": "Kimiko Date",
+   "titles": 8,
+   "titlesOpenEraStated": false,
+   "best": 4
+  },
+  "Leylah Fernandez": {
+   "title": "Leylah Fernandez",
+   "titles": 6,
+   "titlesOpenEraStated": false,
+   "best": 13
+  },
+  "Li Na": {
+   "title": "Li Na",
+   "titles": 9,
+   "titlesOpenEraStated": false,
+   "best": 2
+  },
+  "Linda Nosková": {
+   "title": "Linda Nosková",
+   "titles": 3,
+   "titlesOpenEraStated": false,
+   "best": 6
+  },
+  "Lindsay Davenport": {
+   "title": "Lindsay Davenport",
+   "titles": 55,
+   "titlesOpenEraStated": false,
+   "best": 1
+  },
+  "Lucie Šafářová": {
+   "title": "Lucie Šafářová",
+   "titles": 7,
+   "titlesOpenEraStated": false,
+   "best": 5
+  },
+  "Madison Keys": {
+   "title": "Madison Keys",
+   "titles": 11,
+   "titlesOpenEraStated": false,
+   "best": 5
+  },
+  "Magdalena Maleeva": {
+   "title": "Magdalena Maleeva",
+   "titles": 10,
+   "titlesOpenEraStated": false,
+   "best": 4
+  },
+  "Maja Chwalińska": {
+   "title": "Maja Chwalińska",
+   "titles": 1,
+   "titlesOpenEraStated": false,
+   "best": 11
+  },
+  "Manuela Maleeva": {
+   "title": "Manuela Maleeva",
+   "titles": 19,
+   "titlesOpenEraStated": false,
+   "best": 3
+  },
+  "Margaret Court": {
+   "title": "Margaret Court",
+   "titles": 92,
+   "titlesOpenEraStated": true,
+   "best": 1
+  },
+  "Maria Sakkari": {
+   "title": "Maria Sakkari",
+   "titles": 2,
+   "titlesOpenEraStated": false,
+   "best": 3
+  },
+  "Maria Sharapova": {
+   "title": "Maria Sharapova",
+   "titles": 36,
+   "titlesOpenEraStated": false,
+   "best": 1
+  },
+  "Marion Bartoli": {
+   "title": "Marion Bartoli",
+   "titles": 8,
+   "titlesOpenEraStated": false,
+   "best": 7
+  },
+  "Markéta Vondroušová": {
+   "title": "Markéta Vondroušová",
+   "titles": 3,
+   "titlesOpenEraStated": false,
+   "best": 6
+  },
+  "Marta Kostyuk": {
+   "title": "Marta Kostyuk",
+   "titles": 3,
+   "titlesOpenEraStated": false,
+   "best": 10
+  },
+  "Martina Hingis": {
+   "title": "Martina Hingis",
+   "titles": 43,
+   "titlesOpenEraStated": false,
+   "best": 1
+  },
+  "Martina Navratilova": {
+   "title": "Martina Navratilova",
+   "titles": 167,
+   "titlesOpenEraStated": false,
+   "best": 1
+  },
+  "Mary Joe Fernández": {
+   "title": "Mary Joe Fernandez",
+   "titles": 7,
+   "titlesOpenEraStated": false,
+   "best": 4
+  },
+  "Mary Pierce": {
+   "title": "Mary Pierce",
+   "titles": 18,
+   "titlesOpenEraStated": false,
+   "best": 3
+  },
+  "María José Martínez Sánchez": {
+   "title": "María José Martínez Sánchez",
+   "titles": 5,
+   "titlesOpenEraStated": false,
+   "best": 19
+  },
+  "Mima Jaušovec": {
+   "title": "Mima Jaušovec",
+   "titles": 5,
+   "titlesOpenEraStated": false,
+   "best": 6
+  },
+  "Mirra Andreeva": {
+   "title": "Mirra Andreeva",
+   "titles": 7,
+   "titlesOpenEraStated": false,
+   "best": 2
+  },
+  "Monica Puig": {
+   "title": "Monica Puig",
+   "titles": 2,
+   "titlesOpenEraStated": false,
+   "best": 27
+  },
+  "Monica Seles": {
+   "title": "Monica Seles",
+   "titles": 53,
+   "titlesOpenEraStated": false,
+   "best": 1
+  },
+  "Nadia Petrova": {
+   "title": "Nadia Petrova",
+   "titles": 13,
+   "titlesOpenEraStated": false,
+   "best": 3
+  },
+  "Nancy Gunter": {
+   "title": "Nancy Richey",
+   "titles": 73,
+   "titlesOpenEraStated": false,
+   "best": 2
+  },
+  "Nancy Richey": {
+   "title": "Nancy Richey",
+   "titles": 0,
+   "titlesOpenEraStated": false,
+   "best": 2
+  },
+  "Naomi Osaka": {
+   "title": "Naomi Osaka",
+   "titles": 7,
+   "titlesOpenEraStated": false,
+   "best": 1
+  },
+  "Natasha Zvereva": {
+   "title": "Natasha Zvereva",
+   "titles": 4,
+   "titlesOpenEraStated": false,
+   "best": 5
+  },
+  "Nathalie Tauziat": {
+   "title": "Nathalie Tauziat",
+   "titles": 8,
+   "titlesOpenEraStated": false,
+   "best": 3
+  },
+  "Nicole Vaidišová": {
+   "title": "Nicole Vaidišová",
+   "titles": 6,
+   "titlesOpenEraStated": false,
+   "best": 7
+  },
+  "Olga Morozova": {
+   "title": "Olga Morozova",
+   "titles": 8,
+   "titlesOpenEraStated": false,
+   "best": 3
+  },
+  "Ons Jabeur": {
+   "title": "Ons Jabeur",
+   "titles": 5,
+   "titlesOpenEraStated": false,
+   "best": 2
+  },
+  "Pam Shriver": {
+   "title": "Pam Shriver",
+   "titles": 21,
+   "titlesOpenEraStated": false,
+   "best": 3
+  },
+  "Patty Schnyder": {
+   "title": "Patty Schnyder",
+   "titles": 11,
+   "titlesOpenEraStated": false,
+   "best": 7
+  },
+  "Paula Badosa": {
+   "title": "Paula Badosa",
+   "titles": 4,
+   "titlesOpenEraStated": false,
+   "best": 2
+  },
+  "Peng Shuai": {
+   "title": "Peng Shuai",
+   "titles": 2,
+   "titlesOpenEraStated": false,
+   "best": 14
+  },
+  "Petra Kvitová": {
+   "title": "Petra Kvitová",
+   "titles": 31,
+   "titlesOpenEraStated": false,
+   "best": 2
+  },
+  "Renáta Tomanová": {
+   "title": "Renáta Tomanová",
+   "titles": 4,
+   "titlesOpenEraStated": false,
+   "best": 22
+  },
+  "Roberta Vinci": {
+   "title": "Roberta Vinci",
+   "titles": 10,
+   "titlesOpenEraStated": false,
+   "best": 7
+  },
+  "Rosemary Casals": {
+   "title": "Rosie Casals",
+   "titles": 11,
+   "titlesOpenEraStated": false,
+   "best": 3
+  },
+  "Rosie Casals": {
+   "title": "Rosie Casals",
+   "titles": 11,
+   "titlesOpenEraStated": false,
+   "best": 3
+  },
+  "Sabine Lisicki": {
+   "title": "Sabine Lisicki",
+   "titles": 4,
+   "titlesOpenEraStated": false,
+   "best": 12
+  },
+  "Samantha Stosur": {
+   "title": "Samantha Stosur",
+   "titles": 9,
+   "titlesOpenEraStated": false,
+   "best": 4
+  },
+  "Sara Errani": {
+   "title": "Sara Errani",
+   "titles": 9,
+   "titlesOpenEraStated": false,
+   "best": 5
+  },
+  "Serena Williams": {
+   "title": "Serena Williams",
+   "titles": 73,
+   "titlesOpenEraStated": false,
+   "best": 1
+  },
+  "Sharon Walsh": {
+   "title": "Sharon Walsh",
+   "titles": 0,
+   "titlesOpenEraStated": false,
+   "best": 22
+  },
+  "Simona Halep": {
+   "title": "Simona Halep",
+   "titles": 24,
+   "titlesOpenEraStated": false,
+   "best": 1
+  },
+  "Sloane Stephens": {
+   "title": "Sloane Stephens",
+   "titles": 8,
+   "titlesOpenEraStated": false,
+   "best": 3
+  },
+  "Sofia Kenin": {
+   "title": "Sofia Kenin",
+   "titles": 5,
+   "titlesOpenEraStated": false,
+   "best": 4
+  },
+  "Steffi Graf": {
+   "title": "Steffi Graf",
+   "titles": 107,
+   "titlesOpenEraStated": false,
+   "best": 1
+  },
+  "Sue Barker": {
+   "title": "Sue Barker",
+   "titles": 23,
+   "titlesOpenEraStated": false,
+   "best": 4
+  },
+  "Svetlana Kuznetsova": {
+   "title": "Svetlana Kuznetsova",
+   "titles": 18,
+   "titlesOpenEraStated": false,
+   "best": 2
+  },
+  "Sylvia Hanika": {
+   "title": "Sylvia Hanika",
+   "titles": 6,
+   "titlesOpenEraStated": false,
+   "best": 5
+  },
+  "Tracy Austin": {
+   "title": "Tracy Austin",
+   "titles": 30,
+   "titlesOpenEraStated": false,
+   "best": 1
+  },
+  "Venus Williams": {
+   "title": "Venus Williams",
+   "titles": 49,
+   "titlesOpenEraStated": false,
+   "best": 1
+  },
+  "Vera Zvonareva": {
+   "title": "Vera Zvonareva",
+   "titles": 12,
+   "titlesOpenEraStated": false,
+   "best": 2
+  },
+  "Veronika Kudermetova": {
+   "title": "Veronika Kudermetova",
+   "titles": 2,
+   "titlesOpenEraStated": false,
+   "best": 9
+  },
+  "Victoria Azarenka": {
+   "title": "Victoria Azarenka",
+   "titles": 21,
+   "titlesOpenEraStated": false,
+   "best": 1
+  },
+  "Victoria Mboko": {
+   "title": "Victoria Mboko",
+   "titles": 2,
+   "titlesOpenEraStated": false,
+   "best": 9
+  },
+  "Virginia Ruzici": {
+   "title": "Virginia Ruzici",
+   "titles": 12,
+   "titlesOpenEraStated": false,
+   "best": 8
+  },
+  "Virginia Wade": {
+   "title": "Virginia Wade",
+   "titles": 55,
+   "titlesOpenEraStated": false,
+   "best": 2
+  },
+  "Wendy Turnbull": {
+   "title": "Wendy Turnbull",
+   "titles": 11,
+   "titlesOpenEraStated": false,
+   "best": 3
+  },
+  "Zheng Qinwen": {
+   "title": "Zheng Qinwen",
+   "titles": 6,
+   "titlesOpenEraStated": false,
+   "best": 4
+  },
+  "Zina Garrison": {
+   "title": "Zina Garrison",
+   "titles": 14,
+   "titlesOpenEraStated": false,
+   "best": 4
+  }
+ }
+}

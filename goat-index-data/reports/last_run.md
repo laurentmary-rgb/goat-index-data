@@ -1,6 +1,6 @@
 # Rapport de collecte GOAT Index
 
-Date : 2026-12-10T22:01:20.676Z
+Date : 2026-12-10T22:02:11.003Z
 
 ## ATP
 

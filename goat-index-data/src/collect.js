@@ -215,6 +215,7 @@ export function applyAliases(data, aliases) {
   for (const e of data.events) {
     const a = aliases[e.player];
     if (Array.isArray(a)) a.forEach(p => out.push({ ...e, player: p }));
+    else if (a === '') continue; // lien Wikipédia erroné : ligne ignorée
     else out.push({ ...e, player: a || e.player });
   }
   data.events = out;

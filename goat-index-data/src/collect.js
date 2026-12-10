@@ -210,8 +210,15 @@ export async function collectTour(cfg, log = () => {}) {
 
 // Noms à harmoniser (noms d'épouse, graphies Wikipédia différentes selon les pages).
 export function applyAliases(data, aliases) {
-  const fix = n => aliases[n] || n;
-  data.events.forEach(e => { e.player = fix(e.player); });
+  // Un alias peut renvoyer une liste : cellule à égalité (« S. Graf M. Seles ») -> deux joueuses.
+  const out = [];
+  for (const e of data.events) {
+    const a = aliases[e.player];
+    if (Array.isArray(a)) a.forEach(p => out.push({ ...e, player: p }));
+    else out.push({ ...e, player: a || e.player });
+  }
+  data.events = out;
+  const fix = n => (typeof aliases[n] === 'string' ? aliases[n] : n);
   const w = {};
   for (const [n, v] of Object.entries(data.weeksNo1)) w[fix(n)] = Math.max(w[fix(n)] || 0, v);
   data.weeksNo1 = w;

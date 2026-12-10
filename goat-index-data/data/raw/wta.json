@@ -8763,7 +8763,7 @@
    "event": "Year-end ranking",
    "level": "YE",
    "result": "4",
-   "player": "B.J. King"
+   "player": "Billie Jean King"
   },
   {
    "year": 1975,
@@ -8980,7 +8980,7 @@
    "event": "Year-end ranking",
    "level": "YE",
    "result": "5",
-   "player": "B.J. King"
+   "player": "Billie Jean King"
   },
   {
    "year": 1978,
@@ -9029,7 +9029,7 @@
    "event": "Year-end ranking",
    "level": "YE",
    "result": "2",
-   "player": "C. Evert-Lloyd"
+   "player": "Chris Evert"
   },
   {
    "year": 1979,
@@ -9050,7 +9050,7 @@
    "event": "Year-end ranking",
    "level": "YE",
    "result": "5",
-   "player": "B.J. King"
+   "player": "Billie Jean King"
   },
   {
    "year": 1979,
@@ -9092,7 +9092,7 @@
    "event": "Year-end ranking",
    "level": "YE",
    "result": "1",
-   "player": "C. Evert-Lloyd"
+   "player": "Chris Evert"
   },
   {
    "year": 1980,
@@ -9127,7 +9127,7 @@
    "event": "Year-end ranking",
    "level": "YE",
    "result": "6",
-   "player": "B.J. King"
+   "player": "Billie Jean King"
   },
   {
    "year": 1980,
@@ -9162,7 +9162,7 @@
    "event": "Year-end ranking",
    "level": "YE",
    "result": "1",
-   "player": "C. Evert-Lloyd"
+   "player": "Chris Evert"
   },
   {
    "year": 1981,
@@ -9218,14 +9218,14 @@
    "event": "Year-end ranking",
    "level": "YE",
    "result": "9",
-   "player": "B. Bunge"
+   "player": "Bettina Bunge"
   },
   {
    "year": 1981,
    "event": "Year-end ranking",
    "level": "YE",
    "result": "10",
-   "player": "B. Potter"
+   "player": "Barbara Potter"
   },
   {
    "year": 1982,
@@ -9239,7 +9239,7 @@
    "event": "Year-end ranking",
    "level": "YE",
    "result": "2",
-   "player": "C. Evert-Lloyd"
+   "player": "Chris Evert"
   },
   {
    "year": 1982,
@@ -9288,7 +9288,7 @@
    "event": "Year-end ranking",
    "level": "YE",
    "result": "9",
-   "player": "B. Bunge"
+   "player": "Bettina Bunge"
   },
   {
    "year": 1982,
@@ -9309,7 +9309,7 @@
    "event": "Year-end ranking",
    "level": "YE",
    "result": "2",
-   "player": "C. Evert-Lloyd"
+   "player": "Chris Evert"
   },
   {
    "year": 1983,
@@ -9379,7 +9379,7 @@
    "event": "Year-end ranking",
    "level": "YE",
    "result": "2",
-   "player": "C. Evert-Lloyd"
+   "player": "Chris Evert"
   },
   {
    "year": 1984,
@@ -9421,7 +9421,7 @@
    "event": "Year-end ranking",
    "level": "YE",
    "result": "8",
-   "player": "C. Kohde-Kilsch"
+   "player": "Claudia Kohde-Kilsch"
   },
   {
    "year": 1984,
@@ -9449,7 +9449,7 @@
    "event": "Year-end ranking",
    "level": "YE",
    "result": "2",
-   "player": "C. Evert-Lloyd"
+   "player": "Chris Evert"
   },
   {
    "year": 1985,
@@ -9519,7 +9519,7 @@
    "event": "Year-end ranking",
    "level": "YE",
    "result": "2",
-   "player": "C. Evert-Lloyd"
+   "player": "Chris Evert"
   },
   {
    "year": 1986,
@@ -9554,7 +9554,7 @@
    "event": "Year-end ranking",
    "level": "YE",
    "result": "7",
-   "player": "C. Kohde-Kilsch"
+   "player": "Claudia Kohde-Kilsch"
   },
   {
    "year": 1986,
@@ -9645,7 +9645,7 @@
    "event": "Year-end ranking",
    "level": "YE",
    "result": "10",
-   "player": "C. Kohde-Kilsch"
+   "player": "Claudia Kohde-Kilsch"
   },
   {
    "year": 1988,
@@ -9715,7 +9715,7 @@
    "event": "Year-end ranking",
    "level": "YE",
    "result": "10",
-   "player": "B. Potter"
+   "player": "Barbara Potter"
   },
   {
    "year": 1989,
@@ -9911,7 +9911,7 @@
    "event": "Year-end ranking",
    "level": "YE",
    "result": "8",
-   "player": "M.J. Fernández"
+   "player": "Mary Joe Fernández"
   },
   {
    "year": 1991,
@@ -9967,7 +9967,7 @@
    "event": "Year-end ranking",
    "level": "YE",
    "result": "6",
-   "player": "M.J. Fernández"
+   "player": "Mary Joe Fernández"
   },
   {
    "year": 1992,
@@ -10044,7 +10044,7 @@
    "event": "Year-end ranking",
    "level": "YE",
    "result": "7",
-   "player": "M.J. Fernández"
+   "player": "Mary Joe Fernández"
   },
   {
    "year": 1993,
@@ -10142,7 +10142,14 @@
    "event": "Year-end ranking",
    "level": "YE",
    "result": "1",
-   "player": "S. Graf M. Seles"
+   "player": "Steffi Graf"
+  },
+  {
+   "year": 1995,
+   "event": "Year-end ranking",
+   "level": "YE",
+   "result": "1",
+   "player": "Monica Seles"
   },
   {
    "year": 1995,
@@ -10191,7 +10198,7 @@
    "event": "Year-end ranking",
    "level": "YE",
    "result": "8",
-   "player": "M.J. Fernández"
+   "player": "Mary Joe Fernández"
   },
   {
    "year": 1995,
@@ -10219,7 +10226,14 @@
    "event": "Year-end ranking",
    "level": "YE",
    "result": "2",
-   "player": "M. Seles A. Sánchez Vicario"
+   "player": "Monica Seles"
+  },
+  {
+   "year": 1996,
+   "event": "Year-end ranking",
+   "level": "YE",
+   "result": "2",
+   "player": "Arantxa Sánchez Vicario"
   },
   {
    "year": 1996,
@@ -10345,7 +10359,7 @@
    "event": "Year-end ranking",
    "level": "YE",
    "result": "10",
-   "player": "M.J. Fernández"
+   "player": "Mary Joe Fernández"
   },
   {
    "year": 1998,
@@ -10821,7 +10835,7 @@
    "event": "Year-end ranking",
    "level": "YE",
    "result": "8",
-   "player": "J. Henin-Hardenne"
+   "player": "Justine Henin"
   },
   {
    "year": 2004,
@@ -10877,7 +10891,7 @@
    "event": "Year-end ranking",
    "level": "YE",
    "result": "6",
-   "player": "J. Henin-Hardenne"
+   "player": "Justine Henin"
   },
   {
    "year": 2005,
@@ -10912,7 +10926,7 @@
    "event": "Year-end ranking",
    "level": "YE",
    "result": "1",
-   "player": "J. Henin-Hardenne"
+   "player": "Justine Henin"
   },
   {
    "year": 2006,

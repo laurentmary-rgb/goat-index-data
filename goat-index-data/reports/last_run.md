@@ -1,6 +1,6 @@
 # Rapport de collecte GOAT Index
 
-Date : 2026-12-09T23:58:48.655Z
+Date : 2026-12-10T00:02:48.685Z
 
 ## ATP
 
@@ -77,25 +77,23 @@ Scores ATP publiés dans data/scores/atp.json.
 
 | Rang | Nom | Score | Précédent | Écart |
 | --- | --- | --- | --- | --- |
-| 1 | Steffi Graf | 94.2 | 95.4 | -1.2 |
+| 1 | Steffi Graf | 95.4 | 95.4 | 0 |
 | 2 | Serena Williams | 93.9 | 93.9 | 0 |
 | 3 | Martina Navratilova | 92.8 | 92.8 | 0 |
-| 4 | Chris Evert | 76 | 83.6 | -7.6 (alerte) |
-| 5 | Monica Seles | 65.3 | 67.7 | -2.4 |
+| 4 | Chris Evert | 83.6 | 83.6 | 0 |
+| 5 | Monica Seles | 67.7 | 67.7 | 0 |
 | 6 | Martina Hingis | 61.4 | 61.4 | 0 |
-| 7 | Lindsay Davenport | 53.6 | 53.5 | +0.1 |
-| 8 | Justine Henin | 53.4 | 56.2 | -2.8 |
+| 7 | Justine Henin | 56.2 | 56.2 | 0 |
+| 8 | Lindsay Davenport | 53.5 | 53.5 | 0 |
 | 9 | Venus Williams | 53.2 | 53.2 | 0 |
 | 10 | Aryna Sabalenka | 50.6 | 50.6 | 0 |
 | 11 | Iga Świątek | 50.3 | 50.3 | 0 |
-| 12 | Maria Sharapova | 50.1 | 50 | +0.1 |
-| 13 | Evonne Goolagong Cawley | 44.7 | 44.6 | +0.1 |
-| 14 | Arantxa Sánchez Vicario | 44.7 | 46.1 | -1.4 |
+| 12 | Maria Sharapova | 50 | 50 | 0 |
+| 13 | Arantxa Sánchez Vicario | 46.1 | 46.1 | 0 |
+| 14 | Evonne Goolagong Cawley | 44.6 | 44.6 | 0 |
 | 15 | Simona Halep | 42.6 | 42.6 | 0 |
 
-Probabilité GOAT (5 000 pondérations tirées au hasard) : Martina Navratilova 47 %, Steffi Graf 37.8 %, Serena Williams 15.2 %
-
-1 joueur(s) ont bougé de plus de 5 points : à vérifier avant publication.
+Probabilité GOAT (5 000 pondérations tirées au hasard) : Steffi Graf 48.9 %, Martina Navratilova 38.5 %, Serena Williams 12.6 %
 
 Scores WTA publiés dans data/scores/wta.json.
 

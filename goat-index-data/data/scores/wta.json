@@ -6,31 +6,31 @@
   "pic": 0.15,
   "longevite": 0.15
  },
- "generatedAt": "2026-12-09T23:58:53.746Z",
+ "generatedAt": "2026-12-10T00:02:54.149Z",
  "source": "en.wikipedia.org, CC BY-SA 4.0",
  "probability": {
-  "Martina Navratilova": 47,
-  "Steffi Graf": 37.8,
-  "Serena Williams": 15.2
+  "Steffi Graf": 48.9,
+  "Martina Navratilova": 38.5,
+  "Serena Williams": 12.6
  },
  "players": [
   {
    "rank": 1,
    "name": "Steffi Graf",
-   "score": 94.2,
+   "score": 95.4,
    "palmares": 96.5,
-   "domination": 96.9,
+   "domination": 100,
    "pic": 100,
-   "longevite": 77.2,
+   "longevite": 79.6,
    "gs": 22,
    "gsF": 9,
    "fin": 5,
    "m": 15,
    "olyG": 1,
    "w1": 377,
-   "ye1": 7,
+   "ye1": 8,
    "ye2": 2,
-   "top10": 12,
+   "top10": 13,
    "bigFinalWins": 14,
    "careerSlam": true
   },
@@ -39,7 +39,7 @@
    "name": "Serena Williams",
    "score": 93.9,
    "palmares": 100,
-   "domination": 86.9,
+   "domination": 86.7,
    "pic": 89.6,
    "longevite": 91.8,
    "gs": 23,
@@ -59,7 +59,7 @@
    "name": "Martina Navratilova",
    "score": 92.8,
    "palmares": 88.4,
-   "domination": 100,
+   "domination": 99.8,
    "pic": 87,
    "longevite": 100,
    "gs": 18,
@@ -77,40 +77,40 @@
   {
    "rank": 4,
    "name": "Chris Evert",
-   "score": 76,
+   "score": 83.6,
    "palmares": 83.1,
-   "domination": 70.9,
-   "pic": 70.7,
-   "longevite": 68.6,
+   "domination": 89.4,
+   "pic": 71.5,
+   "longevite": 87.5,
    "gs": 18,
    "gsF": 16,
    "fin": 4,
    "m": 0,
    "olyG": 0,
    "w1": 260,
-   "ye1": 3,
-   "ye2": 1,
-   "top10": 7,
+   "ye1": 5,
+   "ye2": 7,
+   "top10": 15,
    "bigFinalWins": 10,
    "careerSlam": true
   },
   {
    "rank": 5,
    "name": "Monica Seles",
-   "score": 65.3,
+   "score": 67.7,
    "palmares": 58.7,
-   "domination": 56.3,
+   "domination": 63,
    "pic": 91.9,
-   "longevite": 73.6,
+   "longevite": 78.4,
    "gs": 9,
    "gsF": 4,
    "fin": 3,
    "m": 9,
    "olyG": 0,
    "w1": 178,
-   "ye1": 2,
-   "ye2": 1,
-   "top10": 11,
+   "ye1": 3,
+   "ye2": 2,
+   "top10": 13,
    "bigFinalWins": 6,
    "careerSlam": false
   },
@@ -119,7 +119,7 @@
    "name": "Martina Hingis",
    "score": 61.4,
    "palmares": 52.6,
-   "domination": 64.5,
+   "domination": 64.4,
    "pic": 84.8,
    "longevite": 59.1,
    "gs": 5,
@@ -136,10 +136,30 @@
   },
   {
    "rank": 7,
+   "name": "Justine Henin",
+   "score": 56.2,
+   "palmares": 52.2,
+   "domination": 50.6,
+   "pic": 78.8,
+   "longevite": 54.8,
+   "gs": 7,
+   "gsF": 5,
+   "fin": 2,
+   "m": 10,
+   "olyG": 1,
+   "w1": 117,
+   "ye1": 3,
+   "ye2": 0,
+   "top10": 7,
+   "bigFinalWins": 3,
+   "careerSlam": false
+  },
+  {
+   "rank": 8,
    "name": "Lindsay Davenport",
-   "score": 53.6,
+   "score": 53.5,
    "palmares": 43,
-   "domination": 59.2,
+   "domination": 59.1,
    "pic": 60.8,
    "longevite": 68.6,
    "gs": 3,
@@ -151,26 +171,6 @@
    "ye1": 4,
    "ye2": 2,
    "top10": 10,
-   "bigFinalWins": 3,
-   "careerSlam": false
-  },
-  {
-   "rank": 8,
-   "name": "Justine Henin",
-   "score": 53.4,
-   "palmares": 52.2,
-   "domination": 45.4,
-   "pic": 78.8,
-   "longevite": 45.2,
-   "gs": 7,
-   "gsF": 5,
-   "fin": 2,
-   "m": 10,
-   "olyG": 1,
-   "w1": 117,
-   "ye1": 2,
-   "ye2": 0,
-   "top10": 4,
    "bigFinalWins": 3,
    "careerSlam": false
   },
@@ -199,7 +199,7 @@
    "name": "Aryna Sabalenka",
    "score": 50.6,
    "palmares": 41.5,
-   "domination": 50.7,
+   "domination": 50.6,
    "pic": 72.2,
    "longevite": 56.3,
    "gs": 4,
@@ -219,7 +219,7 @@
    "name": "Iga Świątek",
    "score": 50.3,
    "palmares": 43.1,
-   "domination": 51.3,
+   "domination": 51.2,
    "pic": 70.4,
    "longevite": 50.2,
    "gs": 6,
@@ -237,9 +237,9 @@
   {
    "rank": 12,
    "name": "Maria Sharapova",
-   "score": 50.1,
+   "score": 50,
    "palmares": 50.6,
-   "domination": 31.6,
+   "domination": 31.5,
    "pic": 60.7,
    "longevite": 68.6,
    "gs": 5,
@@ -256,10 +256,30 @@
   },
   {
    "rank": 13,
+   "name": "Arantxa Sánchez Vicario",
+   "score": 46.1,
+   "palmares": 43,
+   "domination": 29.6,
+   "pic": 59.3,
+   "longevite": 69.9,
+   "gs": 4,
+   "gsF": 8,
+   "fin": 0,
+   "m": 6,
+   "olyG": 0,
+   "w1": 12,
+   "ye1": 0,
+   "ye2": 3,
+   "top10": 11,
+   "bigFinalWins": 3,
+   "careerSlam": false
+  },
+  {
+   "rank": 14,
    "name": "Evonne Goolagong Cawley",
-   "score": 44.7,
+   "score": 44.6,
    "palmares": 50.8,
-   "domination": 18.1,
+   "domination": 18,
    "pic": 63.5,
    "longevite": 51.7,
    "gs": 7,
@@ -275,31 +295,11 @@
    "careerSlam": false
   },
   {
-   "rank": 14,
-   "name": "Arantxa Sánchez Vicario",
-   "score": 44.7,
-   "palmares": 43,
-   "domination": 25.8,
-   "pic": 58.6,
-   "longevite": 67.3,
-   "gs": 4,
-   "gsF": 8,
-   "fin": 0,
-   "m": 6,
-   "olyG": 0,
-   "w1": 12,
-   "ye1": 0,
-   "ye2": 2,
-   "top10": 10,
-   "bigFinalWins": 3,
-   "careerSlam": false
-  },
-  {
    "rank": 15,
    "name": "Simona Halep",
    "score": 42.6,
    "palmares": 32.7,
-   "domination": 46,
+   "domination": 45.9,
    "pic": 51.4,
    "longevite": 57.7,
    "gs": 2,
@@ -316,6 +316,26 @@
   },
   {
    "rank": 16,
+   "name": "Billie Jean King",
+   "score": 41.5,
+   "palmares": 45.4,
+   "domination": 14.8,
+   "pic": 61.3,
+   "longevite": 54.8,
+   "gs": 8,
+   "gsF": 4,
+   "fin": 0,
+   "m": 0,
+   "olyG": 0,
+   "w1": 0,
+   "ye1": 0,
+   "ye2": 1,
+   "top10": 5,
+   "bigFinalWins": 5,
+   "careerSlam": false
+  },
+  {
+   "rank": 17,
    "name": "Kim Clijsters",
    "score": 41.3,
    "palmares": 40.4,
@@ -335,7 +355,7 @@
    "careerSlam": false
   },
   {
-   "rank": 17,
+   "rank": 18,
    "name": "Margaret Court",
    "score": 41.1,
    "palmares": 54.7,
@@ -355,11 +375,11 @@
    "careerSlam": true
   },
   {
-   "rank": 18,
+   "rank": 19,
    "name": "Victoria Azarenka",
    "score": 39.8,
    "palmares": 32.7,
-   "domination": 33.6,
+   "domination": 33.5,
    "pic": 62.9,
    "longevite": 48.6,
    "gs": 2,
@@ -375,11 +395,11 @@
    "careerSlam": false
   },
   {
-   "rank": 19,
+   "rank": 20,
    "name": "Ashleigh Barty",
-   "score": 39.3,
+   "score": 39.2,
    "palmares": 27.4,
-   "domination": 50.8,
+   "domination": 50.7,
    "pic": 58.8,
    "longevite": 36.1,
    "gs": 3,
@@ -395,31 +415,11 @@
    "careerSlam": false
   },
   {
-   "rank": 20,
-   "name": "Billie Jean King",
-   "score": 37.9,
-   "palmares": 45.4,
-   "domination": 11.4,
-   "pic": 61.3,
-   "longevite": 36.1,
-   "gs": 8,
-   "gsF": 4,
-   "fin": 0,
-   "m": 0,
-   "olyG": 0,
-   "w1": 0,
-   "ye1": 0,
-   "ye2": 1,
-   "top10": 1,
-   "bigFinalWins": 5,
-   "careerSlam": false
-  },
-  {
    "rank": 21,
    "name": "Caroline Wozniacki",
    "score": 37.6,
    "palmares": 26,
-   "domination": 42.1,
+   "domination": 42,
    "pic": 45.1,
    "longevite": 57.7,
    "gs": 1,
@@ -477,9 +477,9 @@
   {
    "rank": 24,
    "name": "Jennifer Capriati",
-   "score": 35.6,
+   "score": 35.5,
    "palmares": 29.9,
-   "domination": 19.1,
+   "domination": 19,
    "pic": 57.9,
    "longevite": 57.7,
    "gs": 3,
@@ -539,7 +539,7 @@
    "name": "Gabriela Sabatini",
    "score": 33.4,
    "palmares": 28.4,
-   "domination": 17.6,
+   "domination": 17.5,
    "pic": 42.3,
    "longevite": 66,
    "gs": 1,
@@ -557,9 +557,9 @@
   {
    "rank": 28,
    "name": "Elena Rybakina",
-   "score": 33.1,
+   "score": 33,
    "palmares": 29.5,
-   "domination": 22.3,
+   "domination": 22.2,
    "pic": 54.8,
    "longevite": 39.9,
    "gs": 3,
@@ -579,7 +579,7 @@
    "name": "Conchita Martínez",
    "score": 31.8,
    "palmares": 26.1,
-   "domination": 17.6,
+   "domination": 17.5,
    "pic": 39.9,
    "longevite": 64.6,
    "gs": 1,
@@ -599,7 +599,7 @@
    "name": "Svetlana Kuznetsova",
    "score": 30.5,
    "palmares": 25.8,
-   "domination": 16.8,
+   "domination": 16.7,
    "pic": 43.3,
    "longevite": 54.8,
    "gs": 2,
@@ -679,7 +679,7 @@
    "name": "Coco Gauff",
    "score": 29.7,
    "palmares": 26.9,
-   "domination": 16,
+   "domination": 15.9,
    "pic": 47,
    "longevite": 43.5,
    "gs": 2,
@@ -717,9 +717,9 @@
   {
    "rank": 36,
    "name": "Jana Novotná",
-   "score": 28.6,
+   "score": 28.5,
    "palmares": 21.5,
-   "domination": 18.6,
+   "domination": 18.5,
    "pic": 41.6,
    "longevite": 53.3,
    "gs": 1,
@@ -759,7 +759,7 @@
    "name": "Jelena Janković",
    "score": 26.3,
    "palmares": 17.6,
-   "domination": 23.8,
+   "domination": 23.7,
    "pic": 35.9,
    "longevite": 46.9,
    "gs": 0,
@@ -777,9 +777,9 @@
   {
    "rank": 39,
    "name": "Dinara Safina",
-   "score": 25,
+   "score": 24.9,
    "palmares": 19,
-   "domination": 21.2,
+   "domination": 21.1,
    "pic": 44.1,
    "longevite": 29.9,
    "gs": 0,
@@ -876,30 +876,10 @@
   },
   {
    "rank": 44,
-   "name": "C. Evert-Lloyd",
-   "score": 23.4,
-   "palmares": 0,
-   "domination": 45.4,
-   "pic": 22.4,
-   "longevite": 57.7,
-   "gs": 0,
-   "gsF": 0,
-   "fin": 0,
-   "m": 0,
-   "olyG": 0,
-   "w1": 0,
-   "ye1": 2,
-   "ye2": 6,
-   "top10": 8,
-   "bigFinalWins": 0,
-   "careerSlam": false
-  },
-  {
-   "rank": 45,
    "name": "Karolína Plíšková",
    "score": 21.9,
    "palmares": 14,
-   "domination": 16.8,
+   "domination": 16.7,
    "pic": 25.7,
    "longevite": 50.2,
    "gs": 0,
@@ -915,7 +895,7 @@
    "careerSlam": false
   },
   {
-   "rank": 46,
+   "rank": 45,
    "name": "Mirra Andreeva",
    "score": 20.6,
    "palmares": 17.4,
@@ -935,7 +915,7 @@
    "careerSlam": false
   },
   {
-   "rank": 47,
+   "rank": 46,
    "name": "Elina Svitolina",
    "score": 20.6,
    "palmares": 17.6,
@@ -955,7 +935,7 @@
    "careerSlam": false
   },
   {
-   "rank": 48,
+   "rank": 47,
    "name": "Vera Zvonareva",
    "score": 20.3,
    "palmares": 15.2,
@@ -975,11 +955,11 @@
    "careerSlam": false
   },
   {
-   "rank": 49,
+   "rank": 48,
    "name": "Barbora Krejčíková",
    "score": 20.1,
    "palmares": 18.7,
-   "domination": 3.7,
+   "domination": 3.6,
    "pic": 40,
    "longevite": 32,
    "gs": 2,
@@ -995,7 +975,7 @@
    "careerSlam": false
   },
   {
-   "rank": 50,
+   "rank": 49,
    "name": "Jessica Pegula",
    "score": 19.9,
    "palmares": 15.7,
@@ -1015,7 +995,7 @@
    "careerSlam": false
   },
   {
-   "rank": 51,
+   "rank": 50,
    "name": "Pam Shriver",
    "score": 18.6,
    "palmares": 7.5,
@@ -1035,7 +1015,7 @@
    "careerSlam": false
   },
   {
-   "rank": 52,
+   "rank": 51,
    "name": "Ons Jabeur",
    "score": 18,
    "palmares": 12.6,
@@ -1055,7 +1035,7 @@
    "careerSlam": false
   },
   {
-   "rank": 53,
+   "rank": 52,
    "name": "Wendy Turnbull",
    "score": 17.7,
    "palmares": 10.7,
@@ -1075,17 +1055,37 @@
    "careerSlam": false
   },
   {
-   "rank": 54,
+   "rank": 53,
    "name": "Helena Suková",
-   "score": 17.7,
+   "score": 17.6,
    "palmares": 14,
-   "domination": 3.7,
+   "domination": 3.6,
    "pic": 19.4,
    "longevite": 50.2,
    "gs": 0,
    "gsF": 4,
    "fin": 0,
    "m": 0,
+   "olyG": 0,
+   "w1": 0,
+   "ye1": 0,
+   "ye2": 0,
+   "top10": 6,
+   "bigFinalWins": 0,
+   "careerSlam": false
+  },
+  {
+   "rank": 54,
+   "name": "Mary Joe Fernández",
+   "score": 17.6,
+   "palmares": 12.9,
+   "domination": 5,
+   "pic": 21.9,
+   "longevite": 48.6,
+   "gs": 0,
+   "gsF": 3,
+   "fin": 0,
+   "m": 1,
    "olyG": 0,
    "w1": 0,
    "ye1": 0,
@@ -1116,26 +1116,6 @@
   },
   {
    "rank": 56,
-   "name": "Bianca Andreescu",
-   "score": 16.9,
-   "palmares": 15.3,
-   "domination": 3.7,
-   "pic": 32.7,
-   "longevite": 27.6,
-   "gs": 1,
-   "gsF": 0,
-   "fin": 0,
-   "m": 2,
-   "olyG": 0,
-   "w1": 0,
-   "ye1": 0,
-   "ye2": 0,
-   "top10": 2,
-   "bigFinalWins": 1,
-   "careerSlam": false
-  },
-  {
-   "rank": 57,
    "name": "Andrea Jaeger",
    "score": 16.8,
    "palmares": 10,
@@ -1152,6 +1132,26 @@
    "ye2": 0,
    "top10": 4,
    "bigFinalWins": 0,
+   "careerSlam": false
+  },
+  {
+   "rank": 57,
+   "name": "Bianca Andreescu",
+   "score": 16.8,
+   "palmares": 15.3,
+   "domination": 3.6,
+   "pic": 32.7,
+   "longevite": 27.6,
+   "gs": 1,
+   "gsF": 0,
+   "fin": 0,
+   "m": 2,
+   "olyG": 0,
+   "w1": 0,
+   "ye1": 0,
+   "ye2": 0,
+   "top10": 2,
+   "bigFinalWins": 1,
    "careerSlam": false
   },
   {
@@ -1239,7 +1239,7 @@
    "name": "Sue Barker",
    "score": 15.8,
    "palmares": 12.8,
-   "domination": 3.7,
+   "domination": 3.6,
    "pic": 28.9,
    "longevite": 32,
    "gs": 1,
@@ -1416,26 +1416,6 @@
   },
   {
    "rank": 71,
-   "name": "Mary Joe Fernández",
-   "score": 14.1,
-   "palmares": 12.9,
-   "domination": 5,
-   "pic": 21.9,
-   "longevite": 25.1,
-   "gs": 0,
-   "gsF": 3,
-   "fin": 0,
-   "m": 1,
-   "olyG": 0,
-   "w1": 0,
-   "ye1": 0,
-   "ye2": 0,
-   "top10": 1,
-   "bigFinalWins": 0,
-   "careerSlam": false
-  },
-  {
-   "rank": 72,
    "name": "Francesca Schiavone",
    "score": 14.1,
    "palmares": 13.9,
@@ -1455,27 +1435,7 @@
    "careerSlam": false
   },
   {
-   "rank": 73,
-   "name": "Zheng Qinwen",
-   "score": 13.9,
-   "palmares": 12.6,
-   "domination": 3.7,
-   "pic": 28.7,
-   "longevite": 19.7,
-   "gs": 0,
-   "gsF": 1,
-   "fin": 0,
-   "m": 1,
-   "olyG": 1,
-   "w1": 0,
-   "ye1": 0,
-   "ye2": 0,
-   "top10": 1,
-   "bigFinalWins": 0,
-   "careerSlam": false
-  },
-  {
-   "rank": 74,
+   "rank": 72,
    "name": "Mima Jaušovec",
    "score": 13.8,
    "palmares": 15.2,
@@ -1495,7 +1455,27 @@
    "careerSlam": false
   },
   {
-   "rank": 75,
+   "rank": 73,
+   "name": "Zheng Qinwen",
+   "score": 13.8,
+   "palmares": 12.6,
+   "domination": 3.6,
+   "pic": 28.7,
+   "longevite": 19.7,
+   "gs": 0,
+   "gsF": 1,
+   "fin": 0,
+   "m": 1,
+   "olyG": 1,
+   "w1": 0,
+   "ye1": 0,
+   "ye2": 0,
+   "top10": 1,
+   "bigFinalWins": 0,
+   "careerSlam": false
+  },
+  {
+   "rank": 74,
    "name": "Amanda Anisimova",
    "score": 13.7,
    "palmares": 12,
@@ -1515,7 +1495,7 @@
    "careerSlam": false
   },
   {
-   "rank": 76,
+   "rank": 75,
    "name": "Jeļena Ostapenko",
    "score": 13.6,
    "palmares": 13,
@@ -1535,7 +1515,7 @@
    "careerSlam": false
   },
   {
-   "rank": 77,
+   "rank": 76,
    "name": "Nancy Richey",
    "score": 13.5,
    "palmares": 14.6,
@@ -1555,11 +1535,11 @@
    "careerSlam": false
   },
   {
-   "rank": 78,
+   "rank": 77,
    "name": "Sylvia Hanika",
-   "score": 13.3,
+   "score": 13.2,
    "palmares": 9.6,
-   "domination": 3.7,
+   "domination": 3.6,
    "pic": 21.5,
    "longevite": 32,
    "gs": 0,
@@ -1575,11 +1555,11 @@
    "careerSlam": false
   },
   {
-   "rank": 79,
+   "rank": 78,
    "name": "Dominika Cibulková",
    "score": 13.1,
    "palmares": 11.4,
-   "domination": 3.7,
+   "domination": 3.6,
    "pic": 24.6,
    "longevite": 22.5,
    "gs": 0,
@@ -1595,7 +1575,7 @@
    "careerSlam": false
   },
   {
-   "rank": 80,
+   "rank": 79,
    "name": "Flavia Pennetta",
    "score": 13,
    "palmares": 12.8,
@@ -1615,7 +1595,7 @@
    "careerSlam": false
   },
   {
-   "rank": 81,
+   "rank": 80,
    "name": "Karolína Muchová",
    "score": 12.7,
    "palmares": 11.2,
@@ -1635,7 +1615,7 @@
    "careerSlam": false
   },
   {
-   "rank": 82,
+   "rank": 81,
    "name": "Virginia Ruzici",
    "score": 12.5,
    "palmares": 13.4,
@@ -1655,7 +1635,7 @@
    "careerSlam": false
   },
   {
-   "rank": 83,
+   "rank": 82,
    "name": "Anke Huber",
    "score": 12.4,
    "palmares": 9.8,
@@ -1675,7 +1655,7 @@
    "careerSlam": false
   },
   {
-   "rank": 84,
+   "rank": 83,
    "name": "Linda Nosková",
    "score": 12.4,
    "palmares": 12,
@@ -1695,7 +1675,7 @@
    "careerSlam": false
   },
   {
-   "rank": 85,
+   "rank": 84,
    "name": "Nadia Petrova",
    "score": 11.6,
    "palmares": 9.7,
@@ -1715,7 +1695,7 @@
    "careerSlam": false
   },
   {
-   "rank": 86,
+   "rank": 85,
    "name": "Nathalie Tauziat",
    "score": 11.3,
    "palmares": 8.2,
@@ -1735,31 +1715,11 @@
    "careerSlam": false
   },
   {
-   "rank": 87,
-   "name": "J. Henin-Hardenne",
-   "score": 11.3,
-   "palmares": 0,
-   "domination": 17.3,
-   "pic": 14.8,
-   "longevite": 32,
-   "gs": 0,
-   "gsF": 0,
-   "fin": 0,
-   "m": 0,
-   "olyG": 0,
-   "w1": 0,
-   "ye1": 1,
-   "ye2": 0,
-   "top10": 3,
-   "bigFinalWins": 0,
-   "careerSlam": false
-  },
-  {
-   "rank": 88,
+   "rank": 86,
    "name": "Dianne Fromholtz",
    "score": 11.1,
    "palmares": 5.6,
-   "domination": 3.7,
+   "domination": 3.6,
    "pic": 13.1,
    "longevite": 38.1,
    "gs": 0,
@@ -1775,7 +1735,7 @@
    "careerSlam": false
   },
   {
-   "rank": 89,
+   "rank": 87,
    "name": "Olga Morozova",
    "score": 10.7,
    "palmares": 8.4,
@@ -1795,7 +1755,7 @@
    "careerSlam": false
   },
   {
-   "rank": 90,
+   "rank": 88,
    "name": "Belinda Bencic",
    "score": 10.7,
    "palmares": 10,
@@ -1815,7 +1775,7 @@
    "careerSlam": false
   },
   {
-   "rank": 91,
+   "rank": 89,
    "name": "Patty Schnyder",
    "score": 10.6,
    "palmares": 8.4,
@@ -1835,7 +1795,7 @@
    "careerSlam": false
   },
   {
-   "rank": 92,
+   "rank": 90,
    "name": "Kiki Bertens",
    "score": 10.6,
    "palmares": 7.4,
@@ -1855,7 +1815,7 @@
    "careerSlam": false
   },
   {
-   "rank": 93,
+   "rank": 91,
    "name": "Jelena Dokić",
    "score": 10.5,
    "palmares": 8.1,
@@ -1875,7 +1835,7 @@
    "careerSlam": false
   },
   {
-   "rank": 94,
+   "rank": 92,
    "name": "Kimiko Date",
    "score": 10.4,
    "palmares": 5.3,
@@ -1895,7 +1855,7 @@
    "careerSlam": false
   },
   {
-   "rank": 95,
+   "rank": 93,
    "name": "Maria Sakkari",
    "score": 10.4,
    "palmares": 7,
@@ -1915,7 +1875,7 @@
    "careerSlam": false
   },
   {
-   "rank": 96,
+   "rank": 94,
    "name": "Chris O'Neil",
    "score": 10.3,
    "palmares": 11.4,
@@ -1935,7 +1895,7 @@
    "careerSlam": false
   },
   {
-   "rank": 97,
+   "rank": 95,
    "name": "Barbara Jordan",
    "score": 10.3,
    "palmares": 11.4,
@@ -1955,7 +1915,7 @@
    "careerSlam": false
   },
   {
-   "rank": 98,
+   "rank": 96,
    "name": "Emma Raducanu",
    "score": 10.3,
    "palmares": 11.4,
@@ -1975,7 +1935,7 @@
    "careerSlam": false
   },
   {
-   "rank": 99,
+   "rank": 97,
    "name": "Amanda Coetzer",
    "score": 10.3,
    "palmares": 7,
@@ -1995,7 +1955,7 @@
    "careerSlam": false
   },
   {
-   "rank": 100,
+   "rank": 98,
    "name": "Rosemary Casals",
    "score": 10,
    "palmares": 8.4,
@@ -2015,7 +1975,7 @@
    "careerSlam": false
   },
   {
-   "rank": 101,
+   "rank": 99,
    "name": "Natasha Zvereva",
    "score": 10,
    "palmares": 7.9,
@@ -2035,7 +1995,7 @@
    "careerSlam": false
   },
   {
-   "rank": 102,
+   "rank": 100,
    "name": "Magdalena Maleeva",
    "score": 9.9,
    "palmares": 8.7,
@@ -2055,7 +2015,7 @@
    "careerSlam": false
   },
   {
-   "rank": 103,
+   "rank": 101,
    "name": "Daniela Hantuchová",
    "score": 9.7,
    "palmares": 7.4,
@@ -2075,7 +2035,7 @@
    "careerSlam": false
   },
   {
-   "rank": 104,
+   "rank": 102,
    "name": "Kerry Melville",
    "score": 9.3,
    "palmares": 7.5,
@@ -2095,7 +2055,7 @@
    "careerSlam": false
   },
   {
-   "rank": 105,
+   "rank": 103,
    "name": "Betty Stöve",
    "score": 9.2,
    "palmares": 5.6,
@@ -2115,7 +2075,7 @@
    "careerSlam": false
   },
   {
-   "rank": 106,
+   "rank": 104,
    "name": "Sara Errani",
    "score": 9.2,
    "palmares": 6.4,
@@ -2135,27 +2095,7 @@
    "careerSlam": false
   },
   {
-   "rank": 107,
-   "name": "S. Graf M. Seles",
-   "score": 9,
-   "palmares": 0,
-   "domination": 17.3,
-   "pic": 14.8,
-   "longevite": 16.6,
-   "gs": 0,
-   "gsF": 0,
-   "fin": 0,
-   "m": 0,
-   "olyG": 0,
-   "w1": 0,
-   "ye1": 1,
-   "ye2": 0,
-   "top10": 1,
-   "bigFinalWins": 0,
-   "careerSlam": false
-  },
-  {
-   "rank": 108,
+   "rank": 105,
    "name": "Johanna Konta",
    "score": 8.7,
    "palmares": 6.2,
@@ -2175,27 +2115,7 @@
    "careerSlam": false
   },
   {
-   "rank": 109,
-   "name": "B.J. King",
-   "score": 8.6,
-   "palmares": 0,
-   "domination": 8,
-   "pic": 5.6,
-   "longevite": 38.1,
-   "gs": 0,
-   "gsF": 0,
-   "fin": 0,
-   "m": 0,
-   "olyG": 0,
-   "w1": 0,
-   "ye1": 0,
-   "ye2": 0,
-   "top10": 4,
-   "bigFinalWins": 0,
-   "careerSlam": false
-  },
-  {
-   "rank": 110,
+   "rank": 106,
    "name": "Anett Kontaveit",
    "score": 8,
    "palmares": 6.2,
@@ -2215,7 +2135,7 @@
    "careerSlam": false
   },
   {
-   "rank": 111,
+   "rank": 107,
    "name": "Renáta Tomanová",
    "score": 7.9,
    "palmares": 8.4,
@@ -2235,7 +2155,7 @@
    "careerSlam": false
   },
   {
-   "rank": 112,
+   "rank": 108,
    "name": "Danielle Collins",
    "score": 7.9,
    "palmares": 7.5,
@@ -2255,7 +2175,7 @@
    "careerSlam": false
   },
   {
-   "rank": 113,
+   "rank": 109,
    "name": "Disappearance of Peng Shuai",
    "score": 7.7,
    "palmares": 8.1,
@@ -2275,7 +2195,7 @@
    "careerSlam": false
   },
   {
-   "rank": 114,
+   "rank": 110,
    "name": "Eugenie Bouchard",
    "score": 7.5,
    "palmares": 6.4,
@@ -2295,7 +2215,7 @@
    "careerSlam": false
   },
   {
-   "rank": 115,
+   "rank": 111,
    "name": "Manuela Maleeva",
    "score": 7.5,
    "palmares": 5.3,
@@ -2315,7 +2235,7 @@
    "careerSlam": false
   },
   {
-   "rank": 116,
+   "rank": 112,
    "name": "Kathy Jordan",
    "score": 7.3,
    "palmares": 5.6,
@@ -2335,7 +2255,7 @@
    "careerSlam": false
   },
   {
-   "rank": 117,
+   "rank": 113,
    "name": "Maja Chwalińska",
    "score": 7.2,
    "palmares": 7.5,
@@ -2355,7 +2275,27 @@
    "careerSlam": false
   },
   {
-   "rank": 118,
+   "rank": 114,
+   "name": "Claudia Kohde-Kilsch",
+   "score": 7.1,
+   "palmares": 0,
+   "domination": 3.6,
+   "pic": 3.1,
+   "longevite": 38.1,
+   "gs": 0,
+   "gsF": 0,
+   "fin": 0,
+   "m": 0,
+   "olyG": 0,
+   "w1": 0,
+   "ye1": 0,
+   "ye2": 0,
+   "top10": 4,
+   "bigFinalWins": 0,
+   "careerSlam": false
+  },
+  {
+   "rank": 115,
    "name": "Lucie Šafářová",
    "score": 6.9,
    "palmares": 5.6,
@@ -2375,7 +2315,7 @@
    "careerSlam": false
   },
   {
-   "rank": 119,
+   "rank": 116,
    "name": "Anna Kournikova",
    "score": 6.9,
    "palmares": 4.9,
@@ -2395,7 +2335,7 @@
    "careerSlam": false
   },
   {
-   "rank": 120,
+   "rank": 117,
    "name": "Carla Suárez Navarro",
    "score": 6.8,
    "palmares": 6.2,
@@ -2415,7 +2355,7 @@
    "careerSlam": false
   },
   {
-   "rank": 121,
+   "rank": 118,
    "name": "Daria Kasatkina",
    "score": 6.8,
    "palmares": 2.5,
@@ -2435,27 +2375,7 @@
    "careerSlam": false
   },
   {
-   "rank": 122,
-   "name": "M. Seles A. Sánchez Vicario",
-   "score": 6.8,
-   "palmares": 0,
-   "domination": 11.4,
-   "pic": 9.7,
-   "longevite": 16.6,
-   "gs": 0,
-   "gsF": 0,
-   "fin": 0,
-   "m": 0,
-   "olyG": 0,
-   "w1": 0,
-   "ye1": 0,
-   "ye2": 1,
-   "top10": 1,
-   "bigFinalWins": 0,
-   "careerSlam": false
-  },
-  {
-   "rank": 123,
+   "rank": 119,
    "name": "Monica Puig",
    "score": 6.5,
    "palmares": 6.6,
@@ -2475,7 +2395,7 @@
    "careerSlam": false
   },
   {
-   "rank": 124,
+   "rank": 120,
    "name": "Man Maleeva-Fragnière",
    "score": 6.5,
    "palmares": 0,
@@ -2495,27 +2415,7 @@
    "careerSlam": false
   },
   {
-   "rank": 125,
-   "name": "M.J. Fernández",
-   "score": 6.5,
-   "palmares": 0,
-   "domination": 0,
-   "pic": 0,
-   "longevite": 43.5,
-   "gs": 0,
-   "gsF": 0,
-   "fin": 0,
-   "m": 0,
-   "olyG": 0,
-   "w1": 0,
-   "ye1": 0,
-   "ye2": 0,
-   "top10": 5,
-   "bigFinalWins": 0,
-   "careerSlam": false
-  },
-  {
-   "rank": 126,
+   "rank": 121,
    "name": "Ai Sugiyama",
    "score": 6.4,
    "palmares": 3.8,
@@ -2535,7 +2435,7 @@
    "careerSlam": false
   },
   {
-   "rank": 127,
+   "rank": 122,
    "name": "Anna Chakvetadze",
    "score": 6.4,
    "palmares": 4.4,
@@ -2555,7 +2455,7 @@
    "careerSlam": false
   },
   {
-   "rank": 128,
+   "rank": 123,
    "name": "Victoria Mboko",
    "score": 6.1,
    "palmares": 5.3,
@@ -2575,7 +2475,7 @@
    "careerSlam": false
   },
   {
-   "rank": 129,
+   "rank": 124,
    "name": "Marta Kostyuk",
    "score": 5.9,
    "palmares": 4.4,
@@ -2595,7 +2495,7 @@
    "careerSlam": false
   },
   {
-   "rank": 130,
+   "rank": 125,
    "name": "Katerina Maleeva",
    "score": 5.9,
    "palmares": 3.8,
@@ -2615,7 +2515,7 @@
    "careerSlam": false
   },
   {
-   "rank": 131,
+   "rank": 126,
    "name": "Irina Spîrlea",
    "score": 5.9,
    "palmares": 3.8,
@@ -2635,7 +2535,7 @@
    "careerSlam": false
   },
   {
-   "rank": 132,
+   "rank": 127,
    "name": "Paula Badosa",
    "score": 5.9,
    "palmares": 4.4,
@@ -2655,7 +2555,7 @@
    "careerSlam": false
   },
   {
-   "rank": 133,
+   "rank": 128,
    "name": "Alicia Molik",
    "score": 5.8,
    "palmares": 5.8,
@@ -2675,7 +2575,7 @@
    "careerSlam": false
   },
   {
-   "rank": 134,
+   "rank": 129,
    "name": "Judy Tegart-Dalton",
    "score": 5.7,
    "palmares": 5.6,
@@ -2695,7 +2595,7 @@
    "careerSlam": false
   },
   {
-   "rank": 135,
+   "rank": 130,
    "name": "Helga Niessen Masthoff",
    "score": 5.7,
    "palmares": 5.6,
@@ -2715,7 +2615,7 @@
    "careerSlam": false
   },
   {
-   "rank": 136,
+   "rank": 131,
    "name": "Helen Gourlay",
    "score": 5.7,
    "palmares": 5.6,
@@ -2735,7 +2635,7 @@
    "careerSlam": false
   },
   {
-   "rank": 137,
+   "rank": 132,
    "name": "Florența Mihai",
    "score": 5.7,
    "palmares": 5.6,
@@ -2755,7 +2655,7 @@
    "careerSlam": false
   },
   {
-   "rank": 138,
+   "rank": 133,
    "name": "Helen Gourlay Cawley",
    "score": 5.7,
    "palmares": 5.6,
@@ -2775,7 +2675,7 @@
    "careerSlam": false
   },
   {
-   "rank": 139,
+   "rank": 134,
    "name": "Betsy Nagelsen",
    "score": 5.7,
    "palmares": 5.6,
@@ -2795,7 +2695,7 @@
    "careerSlam": false
   },
   {
-   "rank": 140,
+   "rank": 135,
    "name": "Sharon Walsh",
    "score": 5.7,
    "palmares": 5.6,
@@ -2815,7 +2715,7 @@
    "careerSlam": false
   },
   {
-   "rank": 141,
+   "rank": 136,
    "name": "Sabine Lisicki",
    "score": 5.7,
    "palmares": 5.6,
@@ -2835,7 +2735,7 @@
    "careerSlam": false
   },
   {
-   "rank": 142,
+   "rank": 137,
    "name": "Roberta Vinci",
    "score": 5.7,
    "palmares": 5.6,
@@ -2855,7 +2755,7 @@
    "careerSlam": false
   },
   {
-   "rank": 143,
+   "rank": 138,
    "name": "Jennifer Brady",
    "score": 5.7,
    "palmares": 5.6,
@@ -2875,7 +2775,7 @@
    "careerSlam": false
   },
   {
-   "rank": 144,
+   "rank": 139,
    "name": "Anastasia Pavlyuchenkova",
    "score": 5.7,
    "palmares": 5.6,
@@ -2895,7 +2795,7 @@
    "careerSlam": false
   },
   {
-   "rank": 145,
+   "rank": 140,
    "name": "Leylah Fernandez",
    "score": 5.7,
    "palmares": 5.6,
@@ -2915,7 +2815,7 @@
    "careerSlam": false
   },
   {
-   "rank": 146,
+   "rank": 141,
    "name": "Chanda Rubin",
    "score": 4.9,
    "palmares": 2.5,
@@ -2935,8 +2835,8 @@
    "careerSlam": false
   },
   {
-   "rank": 147,
-   "name": "C. Kohde-Kilsch",
+   "rank": 142,
+   "name": "Bettina Bunge",
    "score": 4.8,
    "palmares": 0,
    "domination": 0,
@@ -2955,7 +2855,27 @@
    "careerSlam": false
   },
   {
-   "rank": 148,
+   "rank": 143,
+   "name": "Barbara Potter",
+   "score": 4.8,
+   "palmares": 0,
+   "domination": 0,
+   "pic": 0,
+   "longevite": 32,
+   "gs": 0,
+   "gsF": 0,
+   "fin": 0,
+   "m": 0,
+   "olyG": 0,
+   "w1": 0,
+   "ye1": 0,
+   "ye2": 0,
+   "top10": 3,
+   "bigFinalWins": 0,
+   "careerSlam": false
+  },
+  {
+   "rank": 144,
    "name": "Man Maleeva",
    "score": 4.8,
    "palmares": 0,
@@ -2975,7 +2895,7 @@
    "careerSlam": false
   },
   {
-   "rank": 149,
+   "rank": 145,
    "name": "María José Martínez Sánchez",
    "score": 4.7,
    "palmares": 4.4,
@@ -2995,7 +2915,7 @@
    "careerSlam": false
   },
   {
-   "rank": 150,
+   "rank": 146,
    "name": "Aravane Rezaï",
    "score": 4.7,
    "palmares": 4.4,
@@ -3015,7 +2935,7 @@
    "careerSlam": false
   },
   {
-   "rank": 151,
+   "rank": 147,
    "name": "Elena Vesnina",
    "score": 4.7,
    "palmares": 4.4,
@@ -3035,7 +2955,7 @@
    "careerSlam": false
   },
   {
-   "rank": 152,
+   "rank": 148,
    "name": "Camila Giorgi",
    "score": 4.7,
    "palmares": 4.4,
@@ -3055,7 +2975,7 @@
    "careerSlam": false
   },
   {
-   "rank": 153,
+   "rank": 149,
    "name": "Donna Vekić",
    "score": 4.7,
    "palmares": 4.4,
@@ -3075,7 +2995,7 @@
    "careerSlam": false
   },
   {
-   "rank": 154,
+   "rank": 150,
    "name": "Barbara Paulus",
    "score": 4.5,
    "palmares": 2.5,
@@ -3095,7 +3015,7 @@
    "careerSlam": false
   },
   {
-   "rank": 155,
+   "rank": 151,
    "name": "Julie Halard-Decugis",
    "score": 4.5,
    "palmares": 2.5,
@@ -3115,7 +3035,7 @@
    "careerSlam": false
   },
   {
-   "rank": 156,
+   "rank": 152,
    "name": "Barbara Schett",
    "score": 4.5,
    "palmares": 2.5,
@@ -3135,7 +3055,7 @@
    "careerSlam": false
   },
   {
-   "rank": 157,
+   "rank": 153,
    "name": "Andrea Petkovic",
    "score": 4.5,
    "palmares": 2.5,
@@ -3155,7 +3075,7 @@
    "careerSlam": false
   },
   {
-   "rank": 158,
+   "rank": 154,
    "name": "Liudmila Samsonova",
    "score": 4.3,
    "palmares": 3.8,
@@ -3175,67 +3095,7 @@
    "careerSlam": false
   },
   {
-   "rank": 159,
-   "name": "Claudia Kohde-Kilsch",
-   "score": 3.9,
-   "palmares": 0,
-   "domination": 3.7,
-   "pic": 3.1,
-   "longevite": 16.6,
-   "gs": 0,
-   "gsF": 0,
-   "fin": 0,
-   "m": 0,
-   "olyG": 0,
-   "w1": 0,
-   "ye1": 0,
-   "ye2": 0,
-   "top10": 1,
-   "bigFinalWins": 0,
-   "careerSlam": false
-  },
-  {
-   "rank": 160,
-   "name": "B. Bunge",
-   "score": 3.8,
-   "palmares": 0,
-   "domination": 0,
-   "pic": 0,
-   "longevite": 25.1,
-   "gs": 0,
-   "gsF": 0,
-   "fin": 0,
-   "m": 0,
-   "olyG": 0,
-   "w1": 0,
-   "ye1": 0,
-   "ye2": 0,
-   "top10": 2,
-   "bigFinalWins": 0,
-   "careerSlam": false
-  },
-  {
-   "rank": 161,
-   "name": "B. Potter",
-   "score": 3.8,
-   "palmares": 0,
-   "domination": 0,
-   "pic": 0,
-   "longevite": 25.1,
-   "gs": 0,
-   "gsF": 0,
-   "fin": 0,
-   "m": 0,
-   "olyG": 0,
-   "w1": 0,
-   "ye1": 0,
-   "ye2": 0,
-   "top10": 2,
-   "bigFinalWins": 0,
-   "careerSlam": false
-  },
-  {
-   "rank": 162,
+   "rank": 155,
    "name": "Sonay Kartal",
    "score": 3.3,
    "palmares": 2.5,
@@ -3255,7 +3115,7 @@
    "careerSlam": false
   },
   {
-   "rank": 163,
+   "rank": 156,
    "name": "Judith Wiesner",
    "score": 3.3,
    "palmares": 2.5,
@@ -3275,7 +3135,7 @@
    "careerSlam": false
   },
   {
-   "rank": 164,
+   "rank": 157,
    "name": "Leila Meskhi",
    "score": 3.3,
    "palmares": 2.5,
@@ -3295,7 +3155,7 @@
    "careerSlam": false
   },
   {
-   "rank": 165,
+   "rank": 158,
    "name": "Larisa Neiland",
    "score": 3.3,
    "palmares": 2.5,
@@ -3315,7 +3175,7 @@
    "careerSlam": false
   },
   {
-   "rank": 166,
+   "rank": 159,
    "name": "Brenda Schultz",
    "score": 3.3,
    "palmares": 2.5,
@@ -3335,7 +3195,7 @@
    "careerSlam": false
   },
   {
-   "rank": 167,
+   "rank": 160,
    "name": "Lori McNeil",
    "score": 3.3,
    "palmares": 2.5,
@@ -3355,7 +3215,7 @@
    "careerSlam": false
   },
   {
-   "rank": 168,
+   "rank": 161,
    "name": "Karina Habšudová",
    "score": 3.3,
    "palmares": 2.5,
@@ -3375,7 +3235,7 @@
    "careerSlam": false
   },
   {
-   "rank": 169,
+   "rank": 162,
    "name": "Sandrine Testud",
    "score": 3.3,
    "palmares": 2.5,
@@ -3395,7 +3255,7 @@
    "careerSlam": false
   },
   {
-   "rank": 170,
+   "rank": 163,
    "name": "Lina Krasnoroutskaya",
    "score": 3.3,
    "palmares": 2.5,
@@ -3415,7 +3275,7 @@
    "careerSlam": false
   },
   {
-   "rank": 171,
+   "rank": 164,
    "name": "Elena Likhovtseva",
    "score": 3.3,
    "palmares": 2.5,
@@ -3435,7 +3295,7 @@
    "careerSlam": false
   },
   {
-   "rank": 172,
+   "rank": 165,
    "name": "Tatiana Golovin",
    "score": 3.3,
    "palmares": 2.5,
@@ -3455,7 +3315,7 @@
    "careerSlam": false
   },
   {
-   "rank": 173,
+   "rank": 166,
    "name": "Alizé Cornet",
    "score": 3.3,
    "palmares": 2.5,
@@ -3475,7 +3335,7 @@
    "careerSlam": false
   },
   {
-   "rank": 174,
+   "rank": 167,
    "name": "Virginie Razzano",
    "score": 3.3,
    "palmares": 2.5,
@@ -3495,7 +3355,7 @@
    "careerSlam": false
   },
   {
-   "rank": 175,
+   "rank": 168,
    "name": "Sorana Cîrstea",
    "score": 3.3,
    "palmares": 2.5,
@@ -3515,7 +3375,7 @@
    "careerSlam": false
   },
   {
-   "rank": 176,
+   "rank": 169,
    "name": "Timea Bacsinszky",
    "score": 3.3,
    "palmares": 2.5,
@@ -3535,7 +3395,7 @@
    "careerSlam": false
   },
   {
-   "rank": 177,
+   "rank": 170,
    "name": "Kristina Mladenovic",
    "score": 3.3,
    "palmares": 2.5,
@@ -3555,7 +3415,7 @@
    "careerSlam": false
   },
   {
-   "rank": 178,
+   "rank": 171,
    "name": "Anastasija Sevastova",
    "score": 3.3,
    "palmares": 2.5,
@@ -3575,7 +3435,7 @@
    "careerSlam": false
   },
   {
-   "rank": 179,
+   "rank": 172,
    "name": "Alison Riske-Amritraj",
    "score": 3.3,
    "palmares": 2.5,
@@ -3595,7 +3455,7 @@
    "careerSlam": false
   },
   {
-   "rank": 180,
+   "rank": 173,
    "name": "Jil Teichmann",
    "score": 3.3,
    "palmares": 2.5,
@@ -3615,7 +3475,7 @@
    "careerSlam": false
   },
   {
-   "rank": 181,
+   "rank": 174,
    "name": "Beatriz Haddad Maia",
    "score": 3.3,
    "palmares": 2.5,
@@ -3635,7 +3495,7 @@
    "careerSlam": false
   },
   {
-   "rank": 182,
+   "rank": 175,
    "name": "Anhelina Kalinina",
    "score": 3.3,
    "palmares": 2.5,
@@ -3655,7 +3515,7 @@
    "careerSlam": false
   },
   {
-   "rank": 183,
+   "rank": 176,
    "name": "Caroline Dolehide",
    "score": 3.3,
    "palmares": 2.5,
@@ -3675,7 +3535,7 @@
    "careerSlam": false
   },
   {
-   "rank": 184,
+   "rank": 177,
    "name": "Anna Kalinskaya",
    "score": 3.3,
    "palmares": 2.5,
@@ -3695,7 +3555,7 @@
    "careerSlam": false
   },
   {
-   "rank": 185,
+   "rank": 178,
    "name": "Clara Tauson",
    "score": 3.3,
    "palmares": 2.5,
@@ -3715,7 +3575,7 @@
    "careerSlam": false
   },
   {
-   "rank": 186,
+   "rank": 179,
    "name": "Nancy Gunter",
    "score": 2.5,
    "palmares": 0,
@@ -3735,7 +3595,7 @@
    "careerSlam": false
   },
   {
-   "rank": 187,
+   "rank": 180,
    "name": "Françoise Dürr",
    "score": 2.5,
    "palmares": 0,
@@ -3755,7 +3615,7 @@
    "careerSlam": false
   },
   {
-   "rank": 188,
+   "rank": 181,
    "name": "Rosie Casals",
    "score": 2.5,
    "palmares": 0,
@@ -3775,7 +3635,7 @@
    "careerSlam": false
   },
   {
-   "rank": 189,
+   "rank": 182,
    "name": "Greer Stevens",
    "score": 2.5,
    "palmares": 0,
@@ -3795,27 +3655,7 @@
    "careerSlam": false
   },
   {
-   "rank": 190,
-   "name": "Barbara Potter",
-   "score": 2.5,
-   "palmares": 0,
-   "domination": 0,
-   "pic": 0,
-   "longevite": 16.6,
-   "gs": 0,
-   "gsF": 0,
-   "fin": 0,
-   "m": 0,
-   "olyG": 0,
-   "w1": 0,
-   "ye1": 0,
-   "ye2": 0,
-   "top10": 1,
-   "bigFinalWins": 0,
-   "careerSlam": false
-  },
-  {
-   "rank": 191,
+   "rank": 183,
    "name": "Jo Durie",
    "score": 2.5,
    "palmares": 0,
@@ -3835,27 +3675,7 @@
    "careerSlam": false
   },
   {
-   "rank": 192,
-   "name": "Bettina Bunge",
-   "score": 2.5,
-   "palmares": 0,
-   "domination": 0,
-   "pic": 0,
-   "longevite": 16.6,
-   "gs": 0,
-   "gsF": 0,
-   "fin": 0,
-   "m": 0,
-   "olyG": 0,
-   "w1": 0,
-   "ye1": 0,
-   "ye2": 0,
-   "top10": 1,
-   "bigFinalWins": 0,
-   "careerSlam": false
-  },
-  {
-   "rank": 193,
+   "rank": 184,
    "name": "Bonnie Gadusek",
    "score": 2.5,
    "palmares": 0,
@@ -3875,7 +3695,7 @@
    "careerSlam": false
   },
   {
-   "rank": 194,
+   "rank": 185,
    "name": "Kathy Rinaldi",
    "score": 2.5,
    "palmares": 0,
@@ -3895,7 +3715,7 @@
    "careerSlam": false
   },
   {
-   "rank": 195,
+   "rank": 186,
    "name": "Nicole Vaidišová",
    "score": 2.5,
    "palmares": 0,
@@ -3915,7 +3735,7 @@
    "careerSlam": false
   },
   {
-   "rank": 196,
+   "rank": 187,
    "name": "CoCo Vandeweghe",
    "score": 2.5,
    "palmares": 0,
@@ -3935,7 +3755,7 @@
    "careerSlam": false
   },
   {
-   "rank": 197,
+   "rank": 188,
    "name": "Veronika Kudermetova",
    "score": 2.5,
    "palmares": 0,
@@ -3955,7 +3775,7 @@
    "careerSlam": false
   },
   {
-   "rank": 198,
+   "rank": 189,
    "name": "Emma Navarro",
    "score": 2.5,
    "palmares": 0,
@@ -3975,7 +3795,7 @@
    "careerSlam": false
   },
   {
-   "rank": 199,
+   "rank": 190,
    "name": "Ekaterina Alexandrova",
    "score": 2.5,
    "palmares": 0,

@@ -1,16 +1,21 @@
-Rang,Joueur,Score
-1,Novak Djokovic,100
-2,Roger Federer,90.8
-3,Rafael Nadal,87.3
-4,Pete Sampras,71.8
-5,Ivan Lendl,65.7
-6,Jimmy Connors,64.1
-7,Andre Agassi,59.7
-8,Björn Borg,55.5
-9,John McEnroe,55.4
-10,Stefan Edberg,48.9
-11,Carlos Alcaraz,47.6
-12,Andy Murray,47.2
-13,Boris Becker,47
-14,Jannik Sinner,46.2
-15,Mats Wilander,42.1
+Rang,Nom,Score
+1,Novak Djokovic,100.0
+2,Rafael Nadal,92.6
+3,Roger Federer,90.0
+4,Pete Sampras,73.0
+5,Ivan Lendl,66.6
+6,Björn Borg,64.3
+7,Jimmy Connors,63.9
+8,Andre Agassi,62.9
+9,John McEnroe,59.2
+10,Carlos Alcaraz,55.9
+11,Boris Becker,54.1
+12,Stefan Edberg,53.8
+13,Mats Wilander,53.3
+14,Rod Laver,50.8
+15,Andy Murray,48.7
+16,Jannik Sinner,48.2
+17,John Newcombe,45.5
+18,Guillermo Vilas,43.9
+19,Ken Rosewall,43.2
+20,Jim Courier,43.1

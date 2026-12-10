@@ -1749,7 +1749,7 @@
    "event": "French Open",
    "level": "GS",
    "result": "F",
-   "player": "Andrei Medvedev"
+   "player": "Andriy Medvedev"
   },
   {
    "year": 1999,
@@ -4863,13 +4863,6 @@
    "year": 1995,
    "event": "Monte Carlo",
    "level": "M1000",
-   "result": "W",
-   "player": "Thomas Hardy"
-  },
-  {
-   "year": 1995,
-   "event": "Monte Carlo",
-   "level": "M1000",
    "result": "F",
    "player": "Boris Becker"
   },
@@ -5242,7 +5235,7 @@
    "event": "Monte Carlo",
    "level": "M1000",
    "result": "W",
-   "player": "Carlos Moyà"
+   "player": "Carlos Moyá"
   },
   {
    "year": 1998,
@@ -5347,7 +5340,7 @@
    "event": "Indian Wells",
    "level": "M1000",
    "result": "F",
-   "player": "Carlos Moyà"
+   "player": "Carlos Moyá"
   },
   {
    "year": 1999,
@@ -5753,7 +5746,7 @@
    "event": "Monte Carlo",
    "level": "M1000",
    "result": "F",
-   "player": "Carlos Moyà"
+   "player": "Carlos Moyá"
   },
   {
    "year": 2002,
@@ -5802,7 +5795,7 @@
    "event": "Cincinnati",
    "level": "M1000",
    "result": "W",
-   "player": "Carlos Moyà"
+   "player": "Carlos Moyá"
   },
   {
    "year": 2002,
@@ -5865,7 +5858,7 @@
    "event": "Miami",
    "level": "M1000",
    "result": "F",
-   "player": "Carlos Moyà"
+   "player": "Carlos Moyá"
   },
   {
    "year": 2003,
@@ -6012,7 +6005,7 @@
    "event": "Rome",
    "level": "M1000",
    "result": "W",
-   "player": "Carlos Moyà"
+   "player": "Carlos Moyá"
   },
   {
    "year": 2004,
@@ -9106,7 +9099,7 @@
    "event": "Year-end ranking",
    "level": "YE",
    "result": "9",
-   "player": "E. Dibbs"
+   "player": "Eddie Dibbs"
   },
   {
    "year": 1976,
@@ -9169,7 +9162,7 @@
    "event": "Year-end ranking",
    "level": "YE",
    "result": "8",
-   "player": "R. Ramírez"
+   "player": "Raúl Ramírez"
   },
   {
    "year": 1977,
@@ -9225,7 +9218,7 @@
    "event": "Year-end ranking",
    "level": "YE",
    "result": "6",
-   "player": "E. Dibbs"
+   "player": "Eddie Dibbs"
   },
   {
    "year": 1978,
@@ -9239,7 +9232,7 @@
    "event": "Year-end ranking",
    "level": "YE",
    "result": "8",
-   "player": "R. Ramírez"
+   "player": "Raúl Ramírez"
   },
   {
    "year": 1978,
@@ -9316,14 +9309,14 @@
    "event": "Year-end ranking",
    "level": "YE",
    "result": "9",
-   "player": "J. Higueras"
+   "player": "José Higueras"
   },
   {
    "year": 1979,
    "event": "Year-end ranking",
    "level": "YE",
    "result": "10",
-   "player": "E. Dibbs"
+   "player": "Eddie Dibbs"
   },
   {
    "year": 1980,
@@ -9379,7 +9372,7 @@
    "event": "Year-end ranking",
    "level": "YE",
    "result": "8",
-   "player": "JL. Clerc"
+   "player": "José Luis Clerc"
   },
   {
    "year": 1980,
@@ -9393,7 +9386,7 @@
    "event": "Year-end ranking",
    "level": "YE",
    "result": "10",
-   "player": "E. Teltscher"
+   "player": "Eliot Teltscher"
   },
   {
    "year": 1981,
@@ -9442,7 +9435,7 @@
    "event": "Year-end ranking",
    "level": "YE",
    "result": "7",
-   "player": "G. Mayer"
+   "player": "Gene Mayer"
   },
   {
    "year": 1981,
@@ -9505,7 +9498,7 @@
    "event": "Year-end ranking",
    "level": "YE",
    "result": "6",
-   "player": "JL. Clerc"
+   "player": "José Luis Clerc"
   },
   {
    "year": 1982,
@@ -9519,7 +9512,7 @@
    "event": "Year-end ranking",
    "level": "YE",
    "result": "8",
-   "player": "G. Mayer"
+   "player": "Gene Mayer"
   },
   {
    "year": 1982,
@@ -9533,7 +9526,7 @@
    "event": "Year-end ranking",
    "level": "YE",
    "result": "10",
-   "player": "P. McNamara"
+   "player": "Peter McNamara"
   },
   {
    "year": 1983,
@@ -9589,7 +9582,7 @@
    "event": "Year-end ranking",
    "level": "YE",
    "result": "8",
-   "player": "JL. Clerc"
+   "player": "José Luis Clerc"
   },
   {
    "year": 1983,
@@ -9666,7 +9659,7 @@
    "event": "Year-end ranking",
    "level": "YE",
    "result": "9",
-   "player": "E. Teltscher"
+   "player": "Eliot Teltscher"
   },
   {
    "year": 1984,
@@ -9729,7 +9722,7 @@
    "event": "Year-end ranking",
    "level": "YE",
    "result": "8",
-   "player": "A. Järryd"
+   "player": "Anders Järryd"
   },
   {
    "year": 1985,
@@ -10275,7 +10268,7 @@
    "event": "Year-end ranking",
    "level": "YE",
    "result": "6",
-   "player": "Andrei Medvedev"
+   "player": "Andriy Medvedev"
   },
   {
    "year": 1993,
@@ -10562,7 +10555,7 @@
    "event": "Year-end ranking",
    "level": "YE",
    "result": "7",
-   "player": "C. Moya"
+   "player": "Carlos Moyá"
   },
   {
    "year": 1997,
@@ -10779,7 +10772,7 @@
    "event": "Year-end ranking",
    "level": "YE",
    "result": "8",
-   "player": "A. Corretja"
+   "player": "Àlex Corretja"
   },
   {
    "year": 2000,
@@ -10828,7 +10821,7 @@
    "event": "Year-end ranking",
    "level": "YE",
    "result": "5",
-   "player": "JC. Ferrero"
+   "player": "Juan Carlos Ferrero"
   },
   {
    "year": 2001,
@@ -10891,14 +10884,14 @@
    "event": "Year-end ranking",
    "level": "YE",
    "result": "4",
-   "player": "JC. Ferrero"
+   "player": "Juan Carlos Ferrero"
   },
   {
    "year": 2002,
    "event": "Year-end ranking",
    "level": "YE",
    "result": "5",
-   "player": "C. Moya"
+   "player": "Carlos Moyá"
   },
   {
    "year": 2002,
@@ -11346,7 +11339,7 @@
    "event": "Year-end ranking",
    "level": "YE",
    "result": "9",
-   "player": "JM. del Potro"
+   "player": "Juan Martín del Potro"
   },
   {
    "year": 2008,
@@ -11423,7 +11416,7 @@
    "event": "Year-end ranking",
    "level": "YE",
    "result": "10",
-   "player": "JW. Tsonga"
+   "player": "Jo-Wilfried Tsonga"
   },
   {
    "year": 2010,
@@ -11535,7 +11528,7 @@
    "event": "Year-end ranking",
    "level": "YE",
    "result": "6",
-   "player": "JW. Tsonga"
+   "player": "Jo-Wilfried Tsonga"
   },
   {
    "year": 2011,
@@ -11612,21 +11605,21 @@
    "event": "Year-end ranking",
    "level": "YE",
    "result": "7",
-   "player": "JM. del Potro"
+   "player": "Juan Martín del Potro"
   },
   {
    "year": 2012,
    "event": "Year-end ranking",
    "level": "YE",
    "result": "8",
-   "player": "JW. Tsonga"
+   "player": "Jo-Wilfried Tsonga"
   },
   {
    "year": 2012,
    "event": "Year-end ranking",
    "level": "YE",
    "result": "9",
-   "player": "J. Tipsarević"
+   "player": "Janko Tipsarević"
   },
   {
    "year": 2012,
@@ -11668,7 +11661,7 @@
    "event": "Year-end ranking",
    "level": "YE",
    "result": "5",
-   "player": "JM. del Potro"
+   "player": "Juan Martín del Potro"
   },
   {
    "year": 2013,
@@ -11703,7 +11696,7 @@
    "event": "Year-end ranking",
    "level": "YE",
    "result": "10",
-   "player": "JW. Tsonga"
+   "player": "Jo-Wilfried Tsonga"
   },
   {
    "year": 2014,
@@ -11843,7 +11836,7 @@
    "event": "Year-end ranking",
    "level": "YE",
    "result": "10",
-   "player": "JW. Tsonga"
+   "player": "Jo-Wilfried Tsonga"
   },
   {
    "year": 2016,
@@ -12018,7 +12011,7 @@
    "event": "Year-end ranking",
    "level": "YE",
    "result": "5",
-   "player": "JM. del Potro"
+   "player": "Juan Martín del Potro"
   },
   {
    "year": 2018,

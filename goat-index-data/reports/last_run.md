@@ -1,6 +1,6 @@
 # Rapport de collecte GOAT Index
 
-Date : 2026-12-10T22:02:11.003Z
+Date : 2026-12-10T22:03:16.351Z
 
 ## ATP
 
@@ -23,7 +23,7 @@ Date : 2026-12-10T22:02:11.003Z
 | Rafael Nadal, M1000 W | 36 | 36 | OK |
 | Novak Djokovic, semaines n°1 | 428 | 428 | OK |
 | Finales de Grand Chelem | au moins 400 | 468 | OK |
-| Lignes Masters 1000 / WTA 1000 | au moins 400 | 650 | OK |
+| Lignes Masters 1000 / WTA 1000 | au moins 400 | 649 | OK |
 | Saisons de top 10 (1973-2026) | au moins 45 | 54 | OK |
 
 ### Top 15 et écart avec la version précédente

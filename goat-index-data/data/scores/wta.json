@@ -47,7 +47,7 @@
   ]
  },
  "etalon": 186602,
- "generatedAt": "2026-12-10T22:10:30.549Z",
+ "generatedAt": "2026-12-14T07:25:03.742Z",
  "source": "en.wikipedia.org, CC BY-SA 4.0",
  "players": [
   {
@@ -794,7 +794,7 @@
   {
    "rank": 20,
    "name": "Elena Rybakina",
-   "total": 31150.8,
+   "total": 31160.8,
    "points": {
     "Grands Chelems": 15000,
     "Finales de Grand Chelem perdues": 1000,
@@ -805,7 +805,7 @@
     "Masters 1000 et équivalents": 1000,
     "Jeux olympiques": 0,
     "Saisons finies n°1": 500,
-    "Semaines n°1": 130,
+    "Semaines n°1": 140,
     "Semaines n°2 et n°3 (estimées)": 0,
     "Semaines top 10 (estimées)": 20.8,
     "A été n°1 ou n°2": 4000,
@@ -823,7 +823,7 @@
     "olympicGold": 0,
     "olympicSilver": 0,
     "yearEndNo1": 1,
-    "weeksNo1": 13,
+    "weeksNo1": 14,
     "seasonsTop10": 4,
     "bestRanking": 1,
     "titles": 15

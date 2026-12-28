@@ -1,6 +1,6 @@
 # Rapport de collecte GOAT Index (barème v2)
 
-Date : 2026-12-21T06:14:32.167Z
+Date : 2026-12-28T06:15:18.742Z
 
 - Grand Prix Super Series : 213 finales (1978-1989)
 

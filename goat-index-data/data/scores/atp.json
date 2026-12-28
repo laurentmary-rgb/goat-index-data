@@ -47,7 +47,7 @@
   ]
  },
  "etalon": 210250,
- "generatedAt": "2026-12-21T06:17:48.877Z",
+ "generatedAt": "2026-12-28T06:18:17.835Z",
  "source": "en.wikipedia.org, CC BY-SA 4.0",
  "players": [
   {
@@ -833,7 +833,7 @@
   {
    "rank": 21,
    "name": "Alexander Zverev",
-   "total": 32486.8,
+   "total": 32496.8,
    "points": {
     "Grands Chelems": 10000,
     "Finales de Grand Chelem perdues": 4000,
@@ -844,7 +844,7 @@
     "Masters 1000 et équivalents": 3000,
     "Jeux olympiques": 3000,
     "Saisons finies n°1": 500,
-    "Semaines n°1": 80,
+    "Semaines n°1": 90,
     "Semaines n°2 et n°3 (estimées)": 260,
     "Semaines top 10 (estimées)": 46.800000000000004,
     "A été n°1 ou n°2": 4000,
@@ -862,7 +862,7 @@
     "olympicGold": 1,
     "olympicSilver": 0,
     "yearEndNo1": 1,
-    "weeksNo1": 8,
+    "weeksNo1": 9,
     "seasonsTop10": 9,
     "bestRanking": 1,
     "titles": 26

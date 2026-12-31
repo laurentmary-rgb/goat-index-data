@@ -493,14 +493,14 @@
   },
   {
    "year": 1977,
-   "event": "Australian Open (Jan)",
+   "event": "Australian Open (January)",
    "level": "GS",
    "result": "W",
    "player": "Roscoe Tanner"
   },
   {
    "year": 1977,
-   "event": "Australian Open (Jan)",
+   "event": "Australian Open (January)",
    "level": "GS",
    "result": "F",
    "player": "Guillermo Vilas"
@@ -549,14 +549,14 @@
   },
   {
    "year": 1977,
-   "event": "Australian Open (Dec)",
+   "event": "Australian Open (December)",
    "level": "GS",
    "result": "W",
    "player": "Vitas Gerulaitis"
   },
   {
    "year": 1977,
-   "event": "Australian Open (Dec)",
+   "event": "Australian Open (December)",
    "level": "GS",
    "result": "F",
    "player": "John Lloyd"
@@ -4185,7 +4185,7 @@
    "event": "Shanghai Masters",
    "level": "M1000",
    "result": "F",
-   "player": "Rafael Jodar"
+   "player": "Rafael Jódar"
   },
   {
    "year": 2026,
@@ -7657,7 +7657,7 @@
    "event": "Rome",
    "level": "M1000",
    "result": "W",
-   "player": "Alexander Zverev Jr."
+   "player": "Alexander Zverev"
   },
   {
    "year": 2017,
@@ -12607,6 +12607,13 @@
    "level": "YE",
    "result": "10",
    "player": "Rafael Jódar"
+  },
+  {
+   "year": 1995,
+   "event": "Monte Carlo",
+   "level": "M1000",
+   "result": "W",
+   "player": "Thomas Muster"
   }
  ],
  "weeksNo1": {
@@ -12632,9 +12639,9 @@
   "Andy Roddick": 13,
   "Boris Becker": 12,
   "Marat Safin": 9,
+  "Alexander Zverev": 9,
   "John Newcombe": 8,
   "Juan Carlos Ferrero": 8,
-  "Alexander Zverev": 9,
   "Thomas Muster": 6,
   "Marcelo Ríos": 6,
   "Yevgeny Kafelnikov": 6,

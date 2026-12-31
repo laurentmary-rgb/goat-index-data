@@ -19,6 +19,18 @@
    "titlesOpenEraStated": false,
    "best": 8
   },
+  "Alison Riske-Amritraj": {
+   "title": "Alison Riske-Amritraj",
+   "titles": 3,
+   "titlesOpenEraStated": false,
+   "best": 18
+  },
+  "Alizé Cornet": {
+   "title": "Alizé Cornet",
+   "titles": 6,
+   "titlesOpenEraStated": false,
+   "best": 11
+  },
   "Amanda Anisimova": {
    "title": "Amanda Anisimova",
    "titles": 4,
@@ -55,6 +67,12 @@
    "titlesOpenEraStated": false,
    "best": 11
   },
+  "Anastasija Sevastova": {
+   "title": "Anastasija Sevastova",
+   "titles": 4,
+   "titlesOpenEraStated": false,
+   "best": 11
+  },
   "Andrea Jaeger": {
    "title": "Andrea Jaeger",
    "titles": 10,
@@ -79,6 +97,12 @@
    "titlesOpenEraStated": false,
    "best": 1
   },
+  "Anhelina Kalinina": {
+   "title": "Anhelina Kalinina",
+   "titles": 4,
+   "titlesOpenEraStated": false,
+   "best": 25
+  },
   "Anke Huber": {
    "title": "Anke Huber",
    "titles": 12,
@@ -96,6 +120,12 @@
    "titles": 8,
    "titlesOpenEraStated": false,
    "best": 5
+  },
+  "Anna Kalinskaya": {
+   "title": "Anna Kalinskaya",
+   "titles": 1,
+   "titlesOpenEraStated": false,
+   "best": 11
   },
   "Anna Kournikova": {
    "title": "Anna Kournikova",
@@ -129,7 +159,7 @@
   },
   "Barbara Jordan": {
    "title": "Barbara Jordan (tennis)",
-   "titles": 55,
+   "titles": 1,
    "titlesOpenEraStated": false,
    "best": 55
   },
@@ -156,6 +186,12 @@
    "titles": 9,
    "titlesOpenEraStated": false,
    "best": 2
+  },
+  "Beatriz Haddad Maia": {
+   "title": "Beatriz Haddad Maia",
+   "titles": 4,
+   "titlesOpenEraStated": false,
+   "best": 10
   },
   "Belinda Bencic": {
    "title": "Belinda Bencic",
@@ -199,6 +235,12 @@
    "titlesOpenEraStated": false,
    "best": 8
   },
+  "Brenda Schultz": {
+   "title": "Brenda Schultz-McCarthy",
+   "titles": 7,
+   "titlesOpenEraStated": false,
+   "best": 9
+  },
   "Camila Giorgi": {
    "title": "Camila Giorgi",
    "titles": 4,
@@ -210,6 +252,12 @@
    "titles": 2,
    "titlesOpenEraStated": false,
    "best": 6
+  },
+  "Caroline Dolehide": {
+   "title": "Caroline Dolehide",
+   "titles": 0,
+   "titlesOpenEraStated": false,
+   "best": 41
   },
   "Caroline Garcia": {
    "title": "Caroline Garcia",
@@ -240,6 +288,12 @@
    "titles": 1,
    "titlesOpenEraStated": false,
    "best": 80
+  },
+  "Clara Tauson": {
+   "title": "Clara Tauson",
+   "titles": 3,
+   "titlesOpenEraStated": false,
+   "best": 12
   },
   "Claudia Kohde-Kilsch": {
    "title": "Claudia Kohde-Kilsch",
@@ -318,6 +372,12 @@
    "titles": 16,
    "titlesOpenEraStated": false,
    "best": 3
+  },
+  "Elena Likhovtseva": {
+   "title": "Elena Likhovtseva",
+   "titles": 3,
+   "titlesOpenEraStated": false,
+   "best": 15
   },
   "Elena Rybakina": {
    "title": "Elena Rybakina",
@@ -415,12 +475,6 @@
    "titlesOpenEraStated": false,
    "best": 12
   },
-  "Helen Gourlay Cawley": {
-   "title": "Helen Gourlay",
-   "titles": 12,
-   "titlesOpenEraStated": false,
-   "best": 12
-  },
   "Helena Suková": {
    "title": "Helena Suková",
    "titles": 10,
@@ -499,6 +553,12 @@
    "titlesOpenEraStated": false,
    "best": 5
   },
+  "Jil Teichmann": {
+   "title": "Jil Teichmann",
+   "titles": 2,
+   "titlesOpenEraStated": false,
+   "best": 21
+  },
   "Jo Durie": {
    "title": "Jo Durie",
    "titles": 2,
@@ -511,6 +571,12 @@
    "titlesOpenEraStated": false,
    "best": 4
   },
+  "Judith Wiesner": {
+   "title": "Judith Wiesner",
+   "titles": 5,
+   "titlesOpenEraStated": false,
+   "best": 12
+  },
   "Judy Tegart-Dalton": {
    "title": "Judy Tegart-Dalton",
    "titles": 0,
@@ -519,15 +585,21 @@
   },
   "Julie Halard-Decugis": {
    "title": "Julie Halard-Decugis",
-   "titles": null,
+   "titles": 12,
    "titlesOpenEraStated": false,
-   "best": null
+   "best": 7
   },
   "Justine Henin": {
    "title": "Justine Henin",
    "titles": 43,
    "titlesOpenEraStated": false,
    "best": 1
+  },
+  "Karina Habšudová": {
+   "title": "Karina Habšudová",
+   "titles": 1,
+   "titlesOpenEraStated": false,
+   "best": 10
   },
   "Karolína Muchová": {
    "title": "Karolína Muchová",
@@ -559,12 +631,6 @@
    "titlesOpenEraStated": false,
    "best": 7
   },
-  "Kerry Melville": {
-   "title": "Kerry Melville",
-   "titles": 22,
-   "titlesOpenEraStated": false,
-   "best": 7
-  },
   "Kerry Melville Reid": {
    "title": "Kerry Melville",
    "titles": 22,
@@ -589,6 +655,24 @@
    "titlesOpenEraStated": false,
    "best": 4
   },
+  "Kristina Mladenovic": {
+   "title": "Kristina Mladenovic",
+   "titles": 1,
+   "titlesOpenEraStated": false,
+   "best": 10
+  },
+  "Larisa Neiland": {
+   "title": "Larisa Neiland",
+   "titles": 2,
+   "titlesOpenEraStated": false,
+   "best": 13
+  },
+  "Leila Meskhi": {
+   "title": "Leila Meskhi",
+   "titles": 5,
+   "titlesOpenEraStated": false,
+   "best": 12
+  },
   "Leylah Fernandez": {
    "title": "Leylah Fernandez",
    "titles": 6,
@@ -601,6 +685,12 @@
    "titlesOpenEraStated": false,
    "best": 2
   },
+  "Lina Krasnoroutskaya": {
+   "title": "Lina Krasnoroutskaya",
+   "titles": 1,
+   "titlesOpenEraStated": false,
+   "best": 25
+  },
   "Linda Nosková": {
    "title": "Linda Nosková",
    "titles": 3,
@@ -612,6 +702,18 @@
    "titles": 55,
    "titlesOpenEraStated": false,
    "best": 1
+  },
+  "Liudmila Samsonova": {
+   "title": "Liudmila Samsonova",
+   "titles": 5,
+   "titlesOpenEraStated": false,
+   "best": 12
+  },
+  "Lori McNeil": {
+   "title": "Lori McNeil",
+   "titles": 10,
+   "titlesOpenEraStated": false,
+   "best": 9
   },
   "Lucie Šafářová": {
    "title": "Lucie Šafářová",
@@ -739,15 +841,9 @@
    "titlesOpenEraStated": false,
    "best": 3
   },
-  "Nancy Gunter": {
-   "title": "Nancy Richey",
-   "titles": 73,
-   "titlesOpenEraStated": false,
-   "best": 2
-  },
   "Nancy Richey": {
    "title": "Nancy Richey",
-   "titles": 0,
+   "titles": 19,
    "titlesOpenEraStated": false,
    "best": 2
   },
@@ -835,12 +931,6 @@
    "titlesOpenEraStated": false,
    "best": 3
   },
-  "Rosie Casals": {
-   "title": "Rosie Casals",
-   "titles": 11,
-   "titlesOpenEraStated": false,
-   "best": 3
-  },
   "Sabine Lisicki": {
    "title": "Sabine Lisicki",
    "titles": 4,
@@ -852,6 +942,12 @@
    "titles": 9,
    "titlesOpenEraStated": false,
    "best": 4
+  },
+  "Sandrine Testud": {
+   "title": "Sandrine Testud",
+   "titles": 3,
+   "titlesOpenEraStated": false,
+   "best": 9
   },
   "Sara Errani": {
    "title": "Sara Errani",
@@ -889,6 +985,18 @@
    "titlesOpenEraStated": false,
    "best": 4
   },
+  "Sonay Kartal": {
+   "title": "Sonay Kartal",
+   "titles": 1,
+   "titlesOpenEraStated": false,
+   "best": 44
+  },
+  "Sorana Cîrstea": {
+   "title": "Sorana Cîrstea",
+   "titles": 4,
+   "titlesOpenEraStated": false,
+   "best": 15
+  },
   "Steffi Graf": {
    "title": "Steffi Graf",
    "titles": 107,
@@ -912,6 +1020,18 @@
    "titles": 6,
    "titlesOpenEraStated": false,
    "best": 5
+  },
+  "Tatiana Golovin": {
+   "title": "Tatiana Golovin",
+   "titles": 2,
+   "titlesOpenEraStated": false,
+   "best": 12
+  },
+  "Timea Bacsinszky": {
+   "title": "Timea Bacsinszky",
+   "titles": 4,
+   "titlesOpenEraStated": false,
+   "best": 9
   },
   "Tracy Austin": {
    "title": "Tracy Austin",
@@ -960,6 +1080,12 @@
    "titles": 55,
    "titlesOpenEraStated": false,
    "best": 2
+  },
+  "Virginie Razzano": {
+   "title": "Virginie Razzano",
+   "titles": 2,
+   "titlesOpenEraStated": false,
+   "best": 16
   },
   "Wendy Turnbull": {
    "title": "Wendy Turnbull",

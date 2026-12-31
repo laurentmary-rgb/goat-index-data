@@ -111,7 +111,7 @@
    "event": "Australian Open",
    "level": "GS",
    "result": "F",
-   "player": "Kerry Melville"
+   "player": "Kerry Melville Reid"
   },
   {
    "year": 1970,
@@ -559,7 +559,7 @@
    "event": "Australian Open (December)",
    "level": "GS",
    "result": "F",
-   "player": "Helen Gourlay Cawley"
+   "player": "Helen Gourlay"
   },
   {
    "year": 1978,
@@ -2831,14 +2831,14 @@
   },
   {
    "year": 2018,
-   "event": "US Open (details)",
+   "event": "US Open",
    "level": "GS",
    "result": "W",
    "player": "Naomi Osaka"
   },
   {
    "year": 2018,
-   "event": "US Open (details)",
+   "event": "US Open",
    "level": "GS",
    "result": "F",
    "player": "Serena Williams"
@@ -3289,7 +3289,7 @@
    "event": "WTA Finals",
    "level": "FIN",
    "result": "F",
-   "player": "Kerry Melville"
+   "player": "Kerry Melville Reid"
   },
   {
    "year": 1973,
@@ -8094,34 +8094,6 @@
    "player": "Maria Sakkari"
   },
   {
-   "year": 2022,
-   "event": "Wuhan",
-   "level": "M1000",
-   "result": "W",
-   "player": "Peng Shuai"
-  },
-  {
-   "year": 2022,
-   "event": "Wuhan",
-   "level": "M1000",
-   "result": "F",
-   "player": "Peng Shuai"
-  },
-  {
-   "year": 2022,
-   "event": "Beijing",
-   "level": "M1000",
-   "result": "W",
-   "player": "Peng Shuai"
-  },
-  {
-   "year": 2022,
-   "event": "Beijing",
-   "level": "M1000",
-   "result": "F",
-   "player": "Peng Shuai"
-  },
-  {
    "year": 2023,
    "event": "Dubai",
    "level": "M1000",
@@ -8791,7 +8763,7 @@
    "event": "Year-end ranking",
    "level": "YE",
    "result": "8",
-   "player": "Nancy Gunter"
+   "player": "Nancy Richey"
   },
   {
    "year": 1975,
@@ -8847,7 +8819,7 @@
    "event": "Year-end ranking",
    "level": "YE",
    "result": "6",
-   "player": "Rosie Casals"
+   "player": "Rosemary Casals"
   },
   {
    "year": 1976,
@@ -8861,7 +8833,7 @@
    "event": "Year-end ranking",
    "level": "YE",
    "result": "8",
-   "player": "Kerry Melville"
+   "player": "Kerry Melville Reid"
   },
   {
    "year": 1976,
